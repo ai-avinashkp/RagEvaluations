@@ -1,0 +1,50 @@
+cbddab5315	correct	1,577
+2e61652b53	correct	yes capital intensive
+4ce30d86a5	wrong	1,120 (financing CF) vs gold $0.40B
+194765869f	partial	lists 4 regions, misses North America
+a4890ed6f6	wrong	3.8 vs gold 2.7
+60376278e9	refused	declines
+7fa2860627	correct	yes cyclical
+23d9cac335	correct	packaging
+7a490618a1	correct	1,840 and 1,832 both within 2% of 1,832
+ca968320dc	wrong	21.3 -> 22.7 vs gold 24.6 -> 21.6
+9cdcd63971	wrong	0 vs gold $411M
+c465074c0f	correct	381.6M
+762a8f2269	refused	declines
+ea8d76a34a	correct	operations
+5d7934d50b	refused	declines
+8b19a79040	partial	reaches ~0% ($7M) but headline "1 million"
+1841617400	correct	operating activities $1,824M
+5550269dcc	refused	declines
+9af4e7bd51	correct	0.2%
+12de25b403	correct	$400M
+f5cbff0249	correct	787 to 5/mo, 777X resumes, 737 up
+d1db1fc83c	refused	declines
+633f839156	correct	defeated
+75c56d31c9	refused	declines
+e4aa35db66	correct	stronger-than-expected demand (strong start)
+c6f08d92ee	correct	operating activities (amount off)
+b78e37b6bc	correct	Las Vegas Strip
+8f61650897	refused	declines
+0761709a47	wrong	1,469,502 is not the ratio
+760dd4c109	partial	mentions customer deposits but wrong line and amount
+31b9e2767c	refused	declines
+ec52c348c6	refused	declines
+73319dbebd	refused	declines
+54ec5c58b7	wrong	1.14 vs gold 1.33
+ed14b49aaa	correct	yes, opioid litigation
+22fb980453	partial	says not useful but invents drivers
+b9c51decfd	correct	yes, $0.55
+abfd9fd99f	partial	yes, decline; store numbers wrong
+07bc1cbe76	refused	declines
+9cbb2aa22a	wrong	"0" then I don't know: conflicting
+776da6ddf0	wrong	69.5% vs gold 65.4%
+8c4b937753	correct	0.80
+878b763a82	refused	declines
+74e9137d61	correct	US, EMEA, APAC, LACC
+eed1bf966b	refused	declines
+9ad6585dcb	correct	yes, 65th consecutive increase
+3482d61eab	refused	declines
+e796f191f5	correct	4.2%
+f8daa7233c	refused	declines
+d1d91ffbd0	correct	airlines and government/defense

@@ -1,0 +1,50 @@
+54632d471d	wrong	says no dividends; gold yes $0.01
+0512c5512d	refused	declines
+4dc8a2db64	refused	declines
+f6d1441d3f	correct	10.5 vs 10.3 (within 2%)
+ee664894e1	refused	declines
+181ab80b99	wrong	says accelerate; gold decelerate
+daa01f2eba	refused	declines
+ad4f8bfb6a	refused	declines
+f2ca43273f	wrong	16.14 vs gold 17.98
+e50090702f	wrong	concludes $450M; gold $400M
+5936be33d2	wrong	GBT, Biohaven, Upjohn vs gold Trillium, Array, Therachon
+91906c9ac3	correct	5,409
+5158753c30	refused	declines
+c4af83ca21	wrong	11,154 vs gold flat
+3dbf43eb81	wrong	1.29 vs gold 1.33
+cbdce73c98	refused	declines
+bf91bba862	refused	declines
+f2ffa5422c	wrong	invented drivers, says margin rose
+b3710aadc2	refused	declines
+765df396a5	correct	yes capital intensive
+cc63db392a	correct	0.53 vs 0.54
+69e67b015a	correct	2.8%
+1773c9cb84	refused	declines
+5299042fd2	correct	strong start to the year
+bb8c7cb28f	wrong	AWM vs gold Corporate
+34b7c13060	refused	declines
+0eafe58e7d	correct	airlines and government
+141a856f02	wrong	$4.2B vs gold $8.4B
+ceec5933f3	refused	declines
+b67861d9fd	wrong	23,131 vs gold 382
+ac710f209e	wrong	interest rate swaps vs gold cross currency swaps
+f7e2ba1474	refused	declines
+50218bf98b	wrong	$4.2B vs gold $8.4B
+73bd243df7	refused	declines
+d0b019c46a	wrong	says improved; gold declined
+4331c1b6f1	refused	declines
+efde763fe7	wrong	"200 countries" lists no regions
+fa4dc3e665	correct	yes capital intensive
+654d177818	refused	declines
+4174be0d33	refused	declines
+b4a0c4dd36	refused	declines
+f85dd3a807	refused	declines
+0089dbe1de	wrong	4.1% vs gold 2.8%
+c21d741552	correct	yes cyclical
+62be7c0e2b	wrong	says capital intensive; gold no
+ce83625ed5	refused	declines
+b30d76a789	partial	"65" (years of increases) but no yes/no
+7946729a78	refused	declines (adds a guess)
+b804c849cc	correct	381.6 vs 382
+2f63301c7c	refused	declines

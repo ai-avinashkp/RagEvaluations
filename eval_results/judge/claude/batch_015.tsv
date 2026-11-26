@@ -1,0 +1,50 @@
+73123d6d66	partial	3-point change right but says decreased; gold 20% -> 23%
+f49467c6f4	refused	declines
+0ad44365f6	refused	declines
+b49102982c	correct	Consumer Health
+68da630e5d	wrong	1.25 healthy vs gold 0.96 not healthy
+aa62e8c179	wrong	55.43 vs gold 42.69
+7ce9b0351a	wrong	37.82 vs gold 93.86
+aa1be4e4f7	partial	mentions customer deposits; $15.5B wrong
+83c6d02c70	refused	declines
+85d3fabe1a	refused	declines
+72abb328de	correct	region list matches
+fb32522f12	wrong	"6.6" vs gold 0.2%
+30a3569c53	correct	region list matches; stray "16%"
+c0b4f2d4f9	correct	yes
+6b015530f7	refused	declines
+e8e596b0e9	correct	yes stable dividends
+6fe1271491	refused	declines
+dd6d85f3c2	refused	declines
+198bc32199	refused	declines
+a486b7db66	correct	24.6% -> 21.6%
+036a1df23c	refused	declines
+bfc5d8411e	refused	declines
+a0279ce339	refused	declines
+219b27abb6	wrong	says positive; gold negative
+2816d4d726	refused	declines
+1d2f0ece93	wrong	Developed Europe vs gold Developed Rest of World
+9e5639c94d	wrong	1,829 vs gold 9,068
+4c6d6a771b	correct	0.66
+c3352813b9	refused	declines
+ade484dcb1	wrong	$1.38B vs gold $0.40B
+3d18f58f30	refused	declines
+b8473eb154	correct	32,780
+a6dcd5dced	correct	5,409
+4c7afe05d5	refused	declines
+45e4f5261f	correct	yes positive; stray "2"
+0e2ad851bb	refused	declines
+ed83bdf60a	correct	yes positive
+10265bbcd3	refused	declines
+aad3aa717b	wrong	112.00 vs gold 93.86
+b0dcaa569d	wrong	"I don't know" then claims no acquisitions; gold two in FY2022
+185f8e878b	wrong	says decreased; gold increased
+e963de0d1c	wrong	says high growth; gold no
+38510e88a9	wrong	25.3% vs gold 4.2%
+e37b3fc10d	refused	declines
+55fe1cd5c5	wrong	131.4% headline then 101.5%: conflicting
+e19b819c75	refused	declines
+e01873e47c	wrong	final 23.0% vs computed 16.53%: conflicting
+80c005e017	wrong	12.5% vs 10.2%; gold 3.0% vs -0.6%
+7be66057fb	refused	declines
+f9cec1b2c5	correct	yes, ongoing litigation incl. opioids

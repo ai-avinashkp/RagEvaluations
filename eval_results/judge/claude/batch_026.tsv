@@ -1,0 +1,50 @@
+1662ddea20	wrong	12.8% headline then "insufficient data": conflicting
+7552b5af93	correct	yes positive
+1d23873124	refused	declines
+4ab6707a22	wrong	"Americas" vs gold MGM China
+e2306a77dc	refused	declines
+1606f34753	wrong	410 vs gold 12,645
+4b2255e684	correct	operating activities
+5ef643fecd	refused	declines
+2a2ce672b5	correct	2,018
+5960996908	correct	-3.0 points
+a26a51c90e	wrong	"2" gives no answer
+41472ef056	refused	declines
+72be5407c6	refused	declines
+75f3d69315	refused	declines
+5df9354050	refused	declines
+515deef964	wrong	-2.7 points then I don't know: conflicting
+73887d3837	refused	declines
+76d02a848e	wrong	GBT, Biohaven, Upjohn vs gold Trillium, Array, Therachon
+9bd349aa25	refused	declines
+98c2513658	wrong	"7" gives no answer
+d7fdbbd2d8	refused	declines
+257c15f264	correct	$8.4B
+74dbbd3a9d	refused	declines
+4b8c9ad744	refused	declines
+110956e0f3	wrong	says no; gold yes (Upjohn)
+36601db298	refused	declines
+ef065b68a5	wrong	swapped inputs, no final value
+0afe1469eb	refused	declines
+fce0b98a0d	partial	"31 per month" headline; 737/787 up and 777X resuming mentioned
+e3abaa14f8	wrong	33.5% vs gold 39.7%
+934157bd6d	refused	declines
+3963af71f3	wrong	"2" gives no outcome
+8b2177de85	refused	declines
+4a58cf0125	refused	declines
+cbea9c50f6	refused	declines
+9faa17fded	wrong	$1,832M vs gold $382M
+03469cc39e	correct	yes (example invented)
+4e3e3cbf78	wrong	"51.2" repeated vs gold 10.3%
+358756fa57	refused	declines
+3facf75314	refused	declines
+c8dc8646e2	wrong	15.46% vs gold 4.2%
+2dc875f4ec	refused	declines
+7b43ccd177	correct	yes
+8ececad4b3	refused	declines
+905113b08d	correct	5,466
+1bd0240ba7	partial	Data Center/EPYC only; misses semi-custom and Xilinx
+9c6b0900f7	wrong	1.45 healthy vs gold 0.96 not healthy
+f505ca8979	refused	declines
+2ec75f6eff	correct	0
+b7fc3ab3fa	partial	yes matches, reasoning is statutory capital; stray "2"

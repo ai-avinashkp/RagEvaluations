@@ -1,0 +1,27 @@
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45251.master
+2026-11-25 20:59:07 | no slice taken (busy, or one-slice rule); retry 1 scheduled for 202611252109
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45252.master
+2026-11-25 21:09:03 | no slice taken (busy, or one-slice rule); retry 2 scheduled for 202611252119
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45253.master
+2026-11-25 21:19:02 | no slice taken (busy, or one-slice rule); retry 3 scheduled for 202611252129
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45255.master
+2026-11-25 21:29:02 | no slice taken (busy, or one-slice rule); retry 4 scheduled for 202611252139
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45258.master
+2026-11-25 21:39:02 | no slice taken (busy, or one-slice rule); retry 5 scheduled for 202611252149
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45262.master
+2026-11-25 21:52:19 | no slice taken (busy, or one-slice rule); retry 6 scheduled for 202611252202
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45271.master
+2026-11-25 22:48:36 | no slice taken (busy, or one-slice rule); retry 7 scheduled for 202611252258
+another of our jobs holds a slice ( MIG-c7e12075-054a-5bc9-89e9-896eab5f7528); one slice per user
+45273.master
+2026-11-25 23:01:33 | no slice taken (busy, or one-slice rule); retry 8 scheduled for 202611252311
+2026-11-25 23:25:53 | job 45273.master started on slice MIG-c7e12075-054a-5bc9-89e9-896eab5f7528 (MIG 1g.24gb Device 2:)
+2026-11-25 23:41:29 | command exited rc=0
+2026-11-25 23:41:29 | DONE; GPU released

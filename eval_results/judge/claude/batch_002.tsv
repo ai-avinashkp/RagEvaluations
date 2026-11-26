@@ -1,0 +1,50 @@
+7edd8c9860	refused	partial working, then declines
+e676ee8cd3	refused	declines
+cb91729d3d	wrong	claims 42.5% improving; gold says metric not useful
+06d3366ddf	refused	declines
+ca5134f09d	refused	declines
+3b191286d3	refused	declines
+994003120c	wrong	3.05 vs gold 17.98
+e304fa0f05	partial	yes matches, but 13.7->14.1% vs gold 20->20.1%
+8d714a0308	wrong	63.4% vs gold 65.4%
+5c03c05f11	refused	declines
+63f66a108b	refused	declines
+95585c7478	wrong	"2" gives no yes/no answer
+c4bc5dfacc	partial	names Consumer and Industrial; gold Consumer only
+9e7329ee6b	wrong	says yes then IDK; gold no
+a3665b617a	refused	declines
+8f1ff23370	wrong	CCB 3,100 vs gold CIB 3,725
+bb035db949	refused	declines
+3e1e38a87c	refused	declines
+7580b35746	partial	US plus countries, not EMEA/APAC/LACC; stray "2"
+9943e445f7	wrong	CCB vs gold Corporate
+b9461565a0	refused	declines
+2b49af2a57	correct	yes, Commercial Airplanes >20%
+adef2b5f8b	wrong	47.5 vs gold 55.1
+c501efd6e1	refused	declines
+68608bf722	refused	declines
+c8a050aa7a	refused	declines
+01d17ded10	refused	declines
+5e25f93d4b	refused	declines
+a4308d7bd9	correct	yes positive WC (standard definition, gold uses operating items)
+3d4088b4a2	wrong	93,147 vs gold 59,268
+330807b42b	correct	5,466 matches
+8c3758d7bf	refused	declines
+6de2013814	refused	declines
+88f239092f	refused	declines
+3f58c311b2	refused	declines
+fc978ed4a2	correct	Las Vegas Strip
+c4e99cda2c	refused	declines
+27ac1d56b5	refused	declines
+ca9cbd33ed	wrong	"2" gives no answer
+ee4320d32c	refused	declines
+3e2e149963	refused	declines
+cc76cea220	wrong	149,543 not the instrument
+d4549f8c3b	wrong	2.148 vs gold 0.01
+761d4479a4	refused	declines
+833205d030	correct	31.0% vs 30.8%
+2660c2a317	correct	no acquisitions
+7867018d57	correct	yes, 4.85% -> 5.29%
+4a2cb4f4fa	refused	declines
+d366929521	refused	declines
+1501329e25	refused	declines

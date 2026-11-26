@@ -1,0 +1,33 @@
+free 0/15: none
+45281.master
+2026-11-26 00:02:19 | no slice taken (busy, or one-slice rule); retry 1 scheduled for 202611260012
+free 0/15: none
+45287.master
+2026-11-26 00:12:06 | no slice taken (busy, or one-slice rule); retry 2 scheduled for 202611260022
+free 0/15: none
+45289.master
+2026-11-26 00:22:05 | no slice taken (busy, or one-slice rule); retry 3 scheduled for 202611260032
+free 0/15: none
+45292.master
+2026-11-26 00:32:06 | no slice taken (busy, or one-slice rule); retry 4 scheduled for 202611260042
+free 0/15: none
+45293.master
+2026-11-26 00:42:06 | no slice taken (busy, or one-slice rule); retry 5 scheduled for 202611260052
+free 0/15: none
+45295.master
+2026-11-26 00:52:06 | no slice taken (busy, or one-slice rule); retry 6 scheduled for 202611260102
+free 0/15: none
+45298.master
+2026-11-26 01:02:06 | no slice taken (busy, or one-slice rule); retry 7 scheduled for 202611260112
+free 0/15: none
+45299.master
+2026-11-26 01:12:06 | no slice taken (busy, or one-slice rule); retry 8 scheduled for 202611260122
+free 0/15: none
+45300.master
+2026-11-26 01:22:06 | no slice taken (busy, or one-slice rule); retry 9 scheduled for 202611260132
+free 0/15: none
+45301.master
+2026-11-26 01:32:05 | no slice taken (busy, or one-slice rule); retry 10 scheduled for 202611260142
+2026-11-26 01:42:05 | job 45301.master started on slice MIG-c7e12075-054a-5bc9-89e9-896eab5f7528 (MIG 1g.24gb Device 2:)
+2026-11-26 01:57:05 | command exited rc=0
+2026-11-26 01:57:05 | DONE; GPU released

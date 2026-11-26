@@ -1,0 +1,50 @@
+95f5ff7f95	correct	16.52% vs 16.5%
+05719157d3	correct	yes, decades of increases
+ba3e9cdc77	refused	declines
+9e8d18ba80	wrong	700M total vs gold 77.78M remaining
+2fa7e7cb2b	refused	declines
+77a924feac	refused	declines
+b825691119	wrong	headline 19.33 conflicts with computed 6.21
+abb9b914e4	refused	declines
+f53afd0960	refused	declines
+f7d7051336	refused	declines
+3938d6178f	refused	declines
+9c4a23b01f	refused	declines
+01781760ee	refused	declines
+6808871877	refused	declines
+2e9f33a8a5	wrong	2510 vs gold 5,409
+dcfc26c2be	refused	declines
+afc78ecd52	correct	4.625B vs 4.60
+41b2980722	wrong	4,534.7 vs gold 1,616
+4f5897bd92	refused	declines
+74bf24cf57	correct	no, decreased
+7b0784ccc2	refused	declines
+9308a7b97a	wrong	investing vs gold operating
+3cba9c53cd	refused	declines
+f9d9938258	wrong	"29%" gives no customers
+283ff727ae	refused	declines
+21d9e7c332	refused	declines
+0479d67781	refused	declines
+a0981a3e8a	refused	declines
+bf32dc6bed	refused	declines
+570c0dd6df	refused	declines
+81004aabc0	wrong	headline 10.2% conflicts with computed 1.9%
+f76ccc6be3	refused	declines
+acfb32fcda	correct	0
+4488a667a2	refused	declines
+24bf36c04b	correct	Consumer Health
+1de66de41f	refused	declines
+c37c10a27b	wrong	27.3% vs gold 55.1%
+ae5356681c	wrong	16,385 vs gold 9,068
+7abc1ebc42	wrong	4% vs gold flat
+1d8b95b457	refused	declines
+a9bf88cbd2	refused	declines
+4c09a0eeef	correct	0
+f5ce028bb2	wrong	1,196 headline, 1,832 computed, then IDK: conflicting
+af5b80261a	partial	EPYC right; misses semi-custom and Xilinx, adds generic drivers
+4856775465	refused	declines
+d9b7f5f1f0	correct	12,645
+da6baf6a68	wrong	company total, no region named
+ba3b90fe3b	refused	declines
+db92589cdf	refused	declines
+c02ea2e7f9	refused	declines

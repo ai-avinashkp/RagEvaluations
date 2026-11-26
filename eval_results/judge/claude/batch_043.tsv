@@ -1,0 +1,50 @@
+26fe65db71	wrong	invented drivers; gold -1.7% on one-off charges
+ac50d699c1	refused	declines
+177cb052cd	correct	yes, all three segments >20%
+3ea5ac7d22	refused	declines
+63d566913d	wrong	"0 USD" vs gold $66.56
+ca3ce2af5a	wrong	14,544 vs gold flat
+e7be21f1f3	refused	declines (adds a wrong claim)
+8fdd0d59c6	correct	-3.0 points
+3567bd9de5	refused	declines
+159d70fb1e	partial	strong Q1 right; headline growth figures
+5725520809	refused	declines
+a2c5833061	wrong	11,666 vs gold 5,466
+11233e1230	correct	1.46% = 0.0146, rounds to 0.01
+2296e0aea4	refused	declines
+7d0a37acbb	correct	yes, opioid settlements
+e0cf2b379f	correct	0.01425 (1.43%), rounds to 0.01
+6289c02d87	partial	yes, but cites alliance revenues, not JV gain
+8a7d35d468	correct	yes cyclical
+9cd97cbb11	refused	declines
+8cfb339407	correct	yes, $0.55
+ba2adb0b78	wrong	4.4% vs gold 2.8%
+d69617a901	wrong	0.8% vs gold 0.4%
+fc1e27c2e2	refused	declines
+b21cb3b00c	refused	declines
+cb21603ce3	wrong	number dump, no ratio
+87b798cc3f	refused	declines
+2bb73935fe	refused	declines
+4812151bb0	refused	declines
+f937cf2b6c	correct	8,738 million = 8.74B
+6b23a9a944	wrong	"0" then I don't know: conflicting
+e4d0e8f88f	refused	declines
+b1ee86c254	wrong	"113" gives no yes/no
+8b99644325	correct	packaging; stray "3"
+d4915f627f	wrong	another company's drivers, then I don't know
+9d7067b977	refused	declines
+83bb139509	refused	declines
+efe0774fdb	correct	yes, VaR decreased
+9b1f01061f	correct	yes capital intensive
+5b8fd6de0e	refused	declines
+9780804351	wrong	share repurchase vs gold supplemental indentures
+14d92c2d27	correct	strong first quarter
+264a09a181	wrong	2.18 vs gold 0.68
+9c940cc1fe	refused	declines
+7a0158e9df	refused	declines
+44e179d20f	correct	cross currency swaps $32,502M
+1142ba9a79	refused	declines
+18d3a7ae0d	refused	declines
+8d1ebc84ba	partial	yes, decline; store numbers wrong
+a331587466	correct	yes, 13,745 -> 14,882
+2f1eecab45	correct	32,780

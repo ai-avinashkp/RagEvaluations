@@ -1,0 +1,50 @@
+9d8a7e835b	refused	declines
+6f29470117	correct	three FY2023 acquisitions match
+6df0b7acb0	refused	declines
+54b7db50c1	refused	declines
+83f82cfcc4	refused	declines
+0f6b649bb4	refused	declines
+980e259503	refused	declines
+749a1dbdca	refused	declines
+62cff01674	correct	20% -> 23%
+ba1a336c6a	wrong	9.29 vs gold 6.25
+2e0fa625e0	correct	MGM China -44%; stray "3."
+95a367c64e	wrong	says capital intensive; gold no
+b4ce1c0127	refused	declines
+b315781d04	refused	declines
+9fa1208d8f	refused	declines
+93bc9be227	wrong	10.3% vs gold 6.2% (own figures give 6.2)
+ab63cd5b2c	correct	$13.2B
+8d083d7bc1	refused	declines
+3e214498ed	wrong	3.42 headline vs 1.74 computed: conflicting
+f218eda4bd	refused	declines
+8858c6e270	refused	declines
+7871f6ddc2	partial	gives FY2022 rate only, no change
+d1deec3ae2	wrong	0.18 vs gold 0.54
+76a88268eb	wrong	10,355 vs gold 5,466
+29cc263c9a	wrong	16.8% vs gold 4.2%
+3017bb602c	refused	declines
+04d1096bf5	refused	declines
+2ce4b88aeb	wrong	"1, 2" names no products
+83d61419e0	refused	declines
+c14cf8c7cb	correct	defeated
+731d697554	wrong	1.3% vs gold 0.4%
+2e5d4000ba	wrong	-13.5% vs gold 101.5%
+2b7ae04708	refused	declines
+82d075c40d	refused	declines
+5335335aeb	wrong	10,415 / 1,953 vs gold 9,068
+119ed6ca6e	correct	cross currency swaps $32,502M; stray "85 million"
+f40db7c433	wrong	$247M (2021 figure) vs gold $411M
+2a436c755a	refused	declines
+7b302aada2	wrong	1,250 vs gold 9,068
+946a9b5d5b	wrong	18.3% vs gold 16.5%
+5d58b8695c	refused	declines
+14c8b8ff2c	refused	declines
+8e097a0b0f	correct	1.74 vs 1.73
+b11eb38653	correct	yes, BDS >20%
+3d3d615cc5	refused	declines
+e79166df56	wrong	says no (confuses seasonality); gold yes
+dedd0180c7	correct	yes capital intensive
+c7dfc44db8	refused	declines
+135d8b5bbc	refused	declines
+9efbf7f6a4	wrong	"29" and segment text, no answer

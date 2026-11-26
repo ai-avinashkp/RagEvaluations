@@ -1,0 +1,50 @@
+b0782e7b29	correct	yes consistent
+4119d87f09	wrong	1.00 headline vs 1.73 computed: conflicting
+7e6c5434c2	correct	381.6M (headline unit mislabelled)
+910cc927c2	refused	declines
+3b134184bf	refused	declines
+bc5b79980f	wrong	3,033 vs gold 11,588
+4c9fce9378	refused	declines
+21d103d30a	correct	Data Center, Gaming, Xilinx drivers; stray "44%"
+9e6e35b7b2	wrong	21,660 vs gold 16,525
+4ee620f7a0	wrong	"11,650" names no securities
+f036a9e9e4	wrong	$289M (Q1 figure) vs gold $411M
+57c3e66aff	correct	yes, 61st consecutive increase
+ee3cc66ca4	refused	declines
+70fa0e7092	wrong	25.6% vs gold 30.8%
+7dd473af26	wrong	2,750,000,000 vs gold $400M
+fc44caab1a	refused	declines
+d63ac302a1	correct	0.66; headline is an input value
+384762655c	correct	10.3%
+2966736726	wrong	1.47 headline, then 1.95 / 19.53: conflicting
+38eb50514a	refused	declines
+4d932c2699	wrong	213 vs gold 303
+9c232f4f0b	wrong	says no (confuses seasonality); gold yes
+232a2e66b9	wrong	"4" gives no answer
+5ed20b4373	correct	yes, $0.55
+2c87e60a8e	correct	yes, Consumer Healthcare transaction gain
+08757b62c8	refused	declines
+3fc655ebbb	wrong	says accelerate; gold decelerate
+af4a15aa0e	refused	declines
+9b33c8d724	partial	US government right; misses commercial airlines
+7a0434ba1f	refused	declines
+265c3db3bd	refused	declines
+57704c22b3	refused	declines
+ac8cde3da3	refused	declines
+ecbaaab439	refused	declines
+0651c7eb7f	partial	corporate bonds named largest; wrong amount; stray "18,001"
+d6c30fefdb	refused	declines
+c99e829c87	correct	1 point
+d370f48dfb	refused	declines
+4053edbd1f	wrong	"I don't know" then invents drivers
+05118dc430	refused	declines
+a24c11fe47	refused	declines
+7a99ea0eab	wrong	1,441 vs gold 1,832
+7b9c2b60d1	refused	declines
+f3aebbd266	refused	declines
+652f930ef6	refused	declines
+cd9149e157	wrong	104 vs gold 1,616
+e4c603571a	correct	11,588
+0793d93e9d	correct	yes, VaR decreased
+292a2da7b9	wrong	0.63 vs gold 0.54
+ada0e76434	partial	first says increase, then -3.0 points

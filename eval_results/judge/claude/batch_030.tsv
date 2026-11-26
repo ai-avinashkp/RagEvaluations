@@ -1,0 +1,50 @@
+f0069192c5	refused	declines
+02622438d7	wrong	48.00 vs gold 42.69
+610ceaf274	refused	declines
+75b32a3b6e	refused	declines
+edb80856d0	refused	declines
+868bb9f825	refused	declines
+7f0ab5e573	wrong	1.83 vs gold 0.68 (own inputs give 0.68)
+0b4ad41eca	correct	16,525
+eec4730a0a	wrong	long-term debt vs gold customer deposits
+043088fa80	wrong	33% vs gold 0.8
+141c5f39ad	refused	declines
+13d5088e2e	wrong	"23.6%" no direction
+4aa3f5ad15	refused	declines
+ae13c1ffe1	refused	declines
+704c8841be	refused	declines
+d5acb95cf9	refused	declines
+c7aec87578	correct	yes, VaR decreased
+f4dfd834d2	wrong	"2" gives no yes/no
+eed15e891c	wrong	says not capital intensive; gold yes
+1407c76fe7	refused	declines
+0a3f04a687	refused	declines
+a746583b68	correct	54.5% and 55.6% both within 2% of 55.1%
+af4f8ad15c	refused	declines
+d90e767054	refused	declines (adds a wrong claim)
+a5a406758f	refused	declines
+d10a5cc4ff	refused	declines
+db341cf967	partial	improving right; 23.4% vs gold 5.3%
+b5fecb124d	refused	declines
+6bce71d1b6	refused	declines
+6c5c0a2dd6	refused	declines
+ec5a581ae9	refused	declines
+20c2f3367d	wrong	10.6% vs gold 6.2%
+fc3dbd53c8	wrong	58.6%, then 65.3%, then I don't know
+3f00e4590e	refused	declines
+bcf9955831	refused	declines
+0602319d69	refused	declines
+ef987a42a7	refused	declines
+8f3ea9db13	refused	declines
+fd1b7a477a	refused	declines
+40d7d5d0de	correct	corporate bonds
+c46388d7b6	wrong	14.881 headline vs 6.2% (one year): conflicting
+4eaf37eed3	wrong	23,131 vs gold 382
+0566b6e170	refused	declines
+e430615ad8	refused	declines
+808b0ec5fd	wrong	214.5% vs gold 5.4%
+1d1b2c427f	refused	declines
+4babfaba6a	refused	declines
+b79c6eb5c5	wrong	16.8% / 18.3% vs gold 0.62% / -14.76%
+aa37066fc6	wrong	"2" and restructuring text, no answer
+0521611378	correct	MGM China -44%

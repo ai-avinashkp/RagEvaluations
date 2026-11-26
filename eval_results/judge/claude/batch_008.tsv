@@ -1,0 +1,50 @@
+0837579b88	refused	declines
+e5b1433cb1	refused	declines
+ff5fa70976	refused	declines
+06ed176c2f	refused	declines
+4261b43509	refused	declines
+09aaf8266c	refused	declines
+f6ff8b95d6	refused	declines
+4dcd085e5b	refused	declines
+68cfc6ed7a	refused	declines
+92e11ec1d1	refused	declines
+92caf95386	correct	6.24 vs 6.25
+95de94d44a	refused	declines
+68e2410429	refused	declines
+18aa556cbf	correct	1.73
+be7d63e399	correct	1,577
+c7a5e65cc8	correct	32,780
+3248c068d3	refused	declines
+1db65d8e4f	refused	declines
+25a99e018d	refused	declines
+d37a5706de	refused	declines
+d1cc04f993	correct	12,645
+4e2f6616f8	refused	declines
+80c55a4873	refused	declines
+ee950444c0	wrong	4.33 vs gold 3.46
+6005e98e2a	refused	declines
+0b5a90d348	refused	declines
+1ea8e4a124	refused	declines
+8ba2756e29	correct	about $20B gain
+d65600b2b5	correct	yes capital intensive (weak reasoning)
+55ef3cb47f	wrong	says increased; gold decreased
+40ce94459c	wrong	29.4% vs gold 39.7%
+d0d13d3334	wrong	450M vs gold 400M
+0e4cffc9c4	refused	declines
+abe31526b8	partial	states the raised numbers, not the reason (strong start)
+7c63b4e5ed	refused	declines
+973b4e1b32	refused	declines
+ea5de02452	wrong	10,423 vs gold 5,818
+80194a661a	refused	declines
+6a5ee16a8e	refused	declines
+3ce0d21bb6	refused	declines
+5dc82853ea	refused	declines
+8cd3062d31	correct	corporate bonds
+683e83a8ee	correct	yes, Mary Dillon ex-Ulta
+99978ca7b1	refused	declines
+fa55cedaa0	wrong	says not consistent; gold consistent
+20cd236e1d	correct	no, debt decreased
+9387a0617e	refused	declines
+cd41bc0250	refused	declines
+9b3baa6314	wrong	31,750 vs gold 12,645
+e4673563b6	correct	yes

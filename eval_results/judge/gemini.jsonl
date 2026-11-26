@@ -1,0 +1,10 @@
+{"id": "2de4da0f81", "verdict": "refused", "reason": "The model declined to answer the question with \"I don't know.\"", "model": "gemini-3.5-flash"}
+{"id": "f04160764a", "verdict": "refused", "reason": "The model stated \"I don't know\", declining to answer.", "model": "gemini-3.5-flash"}
+{"id": "1694850a04", "verdict": "refused", "reason": "The model answered 'I don't know.', which is a refusal.", "model": "gemini-3.5-flash"}
+{"id": "64e7fc2aaa", "verdict": "refused", "reason": "The model declined to answer with 'I don't know.'", "model": "gemini-3.5-flash"}
+{"id": "29342daf2a", "verdict": "refused", "reason": "The model answered 'I don't know', which is a refusal.", "model": "gemini-3.5-flash"}
+{"id": "c847b2abf1", "verdict": "refused", "reason": "The model explicitly declined to answer with 'I don't know.'", "model": "gemini-3.5-flash"}
+{"id": "b3f0f19151", "verdict": "refused", "reason": "The model answered 'I don't know', which is a refusal.", "model": "gemini-3.5-flash"}
+{"id": "bb035db949", "verdict": "refused", "reason": "The model explicitly declined to answer by stating \"I don't know.\"", "model": "gemini-3.5-flash"}
+{"id": "9565be7af7", "verdict": "refused", "reason": "The model declined to answer by stating 'I don't know.'", "model": "gemini-3.5-flash"}
+{"id": "4c9fce9378", "verdict": "refused", "reason": "The model answered 'I don't know.', which is a refusal.", "model": "gemini-3.5-flash"}

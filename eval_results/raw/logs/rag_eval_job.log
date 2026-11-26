@@ -1,0 +1,9 @@
+2026-11-25 16:35:42 | job 45208.master started on slice MIG-004fd09c-9a79-5488-bc35-54fb8de861f1 (MIG 1g.24gb Device 0:)
+2026-11-25 20:40:45 | command exited rc=1
+2026-11-25 20:40:45 | STOP file present; not resubmitting
+2026-11-25 20:50:59 | job 45249.master started on slice MIG-c7e12075-054a-5bc9-89e9-896eab5f7528 (MIG 1g.24gb Device 2:)
+2026-11-25 21:21:11 | command exited rc=1
+2026-11-25 21:21:11 | STOP file present; not resubmitting
+2026-11-25 21:21:50 | job 45254.master started on slice MIG-c7e12075-054a-5bc9-89e9-896eab5f7528 (MIG 1g.24gb Device 2:)
+2026-11-25 23:25:45 | command exited rc=0
+2026-11-25 23:25:45 | DONE; GPU released

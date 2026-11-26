@@ -1,0 +1,50 @@
+8e50ffe099	wrong	"2" vs gold 1 point
+225affa3f2	wrong	says improving; gold says metric not useful
+ae727bd8c1	refused	declines
+d05fb0997c	refused	declines
+f2e8ba9e46	correct	$20B
+6c120e9ee1	refused	declines
+6b0ceb6784	refused	declines
+48fcb50c75	refused	declines
+2b64096903	correct	Trillium, Array, Therachon
+9571362773	correct	main regions listed
+cd9c3cf453	wrong	29.37% vs gold 39.7%
+282fd5b298	refused	declines
+8571b8c1d7	wrong	1.43 vs gold 1.73
+12796e8e39	refused	declines
+bdf9a92c2b	correct	5,409
+4d59362be7	refused	declines
+d29107f91c	refused	declines
+807caa5da1	wrong	25,466 headline vs 5,466 in text: conflicting
+26e62385d6	refused	declines
+9833e794ab	wrong	"9.5%" no comparison
+d6337cff5d	refused	declines; adds that metric may not be useful
+ff15fc55b0	refused	declines
+065e6228e3	correct	three notes on NYSE
+7f217c7f3b	refused	declines
+a4a8f9bf24	refused	declines
+3f812c30fa	wrong	1,327 vs gold 382
+bcc6046575	correct	yes, Commercial Airplanes >20%
+afe4eae041	refused	declines
+9e6f9d0896	partial	implies healthy; 2.38 vs gold 1.57
+bd2e2c3621	correct	39.7%
+334b91dc66	correct	4.625B vs 4.60
+06e5181297	refused	declines
+c54f9dbef0	partial	describes restructuring plan; misses employee 87%; odd "$6 million"
+453b190fe1	wrong	3.02 headline then 8.74: conflicting
+a5bbff5c72	correct	operating activities
+4fb3cec6b0	wrong	says improving; gold declined
+1ffb25cd59	refused	declines
+2a76a52d70	refused	declines
+3276bb49d9	wrong	51,703 then I don't know: conflicting
+ebd741a14c	wrong	31,409 vs gold 5,409
+d35b7b7ecf	refused	declines
+84d0b60f1c	correct	yes capital intensive
+7392d4bbb2	refused	declines
+ab0b1c756d	refused	declines
+977d7e4d66	wrong	"2" gives no yes/no
+c6439750c9	wrong	0.85 vs gold 0.54
+98648899ec	partial	no/decreased right; $1.5B vs gold $2.5B
+ec99d87c8d	correct	operating activities
+28b71b3c7d	correct	$13.2B
+0a0edb4f11	wrong	AWM vs gold CIB

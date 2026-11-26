@@ -1,0 +1,880 @@
+=== setup start 2026-11-25 16:35:42
+setup: building /Data3/<user>/envs/rag
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /Data3/<user>/envs/rag/bin/python -m pip install --upgrade pip
+RAG_ENV_OK torch 2.11.0+cu128 cuda True transformers 5.14.1 pymupdf 1.28.2
+setup: building /Data3/<user>/envs/rag_dl
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /Data3/<user>/envs/rag_dl/bin/python -m pip install --upgrade pip
+DOCLING_ENV_OK torch 2.11.0+cu128
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+FinanceBench filings present: 84 / 84
+=== s1_parse start 2026-11-25 16:36:45
+2026-11-25 16:36:45 | pymupdf_plain: 170 docs, 170 to parse with 6 workers
+2026-11-25 16:36:45 |   [pymupdf_plain 1/170] arxiv_2611.30920v1: 19p 19 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 2/170] arxiv_2611.30735v1: 32p 32 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 3/170] arxiv_2611.30182v1: 7p 7 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 4/170] arxiv_2611.29703v1: 23p 23 el 0.2s
+2026-11-25 16:36:45 |   [pymupdf_plain 5/170] arxiv_2611.31322v1: 27p 27 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 6/170] arxiv_2611.30198v1: 16p 16 el 0.2s
+2026-11-25 16:36:45 |   [pymupdf_plain 7/170] arxiv_2611.31613v1: 23p 23 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 8/170] arxiv_2611.30408v1: 15p 15 el 0.2s
+2026-11-25 16:36:45 |   [pymupdf_plain 9/170] arxiv_2611.31860v1: 18p 18 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 10/170] arxiv_2611.32420v1: 5p 5 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 11/170] arxiv_2611.31564v1: 32p 32 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 12/170] arxiv_2611.31448v1: 23p 23 el 0.2s
+2026-11-25 16:36:45 |   [pymupdf_plain 13/170] arxiv_2611.32091v1: 31p 31 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 14/170] arxiv_2611.32589v1: 21p 21 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 15/170] arxiv_2611.32139v1: 21p 21 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 16/170] arxiv_2611.32703v1: 8p 8 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 17/170] arxiv_2611.32814v1: 14p 14 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 18/170] arxiv_2611.32679v1: 13p 13 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 19/170] arxiv_2611.32888v1: 22p 22 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 20/170] arxiv_2611.32882v1: 10p 10 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 21/170] arxiv_2611.32928v1: 13p 13 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 22/170] arxiv_2611.32947v1: 29p 29 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 23/170] arxiv_2611.32960v1: 17p 17 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 24/170] arxiv_2611.32913v1: 24p 24 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 25/170] arxiv_2611.33104v1: 14p 14 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 26/170] arxiv_2611.33050v1: 25p 25 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 27/170] arxiv_2611.33133v1: 11p 11 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 28/170] arxiv_2611.33111v1: 22p 22 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 29/170] arxiv_2611.33094v1: 37p 37 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 30/170] owid_annual-co2-emissions-per-country: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 31/170] owid_child-mortality: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 32/170] owid_children-born-per-woman: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 33/170] owid_co-emissions-per-capita: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 34/170] owid_gdp-per-capita-worldbank: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 35/170] owid_life-expectancy: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 36/170] owid_literacy-rate: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 37/170] owid_military-spending-as-a-share-of-gdp-sipri: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 38/170] owid_per-capita-energy-use: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 39/170] owid_population: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 40/170] owid_share-electricity-renewables: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 41/170] owid_share-of-individuals-using-the-internet: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 42/170] owid_share-of-population-in-extreme-poverty: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 43/170] owid_share-of-population-urban: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 44/170] owid_temperature-anomaly: 1p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 45/170] arxiv_2611.33130v1: 40p 40 el 0.2s
+2026-11-25 16:36:45 |   [pymupdf_plain 46/170] arxiv_2611.33158v1: 11p 11 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 47/170] wb_scanned_D1558659: 106p 99 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 48/170] wb_scanned_D32720069: 58p 58 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 49/170] wb_scanned_D1778650: 130p 129 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 50/170] arxiv_2611.33151v1: 38p 38 el 0.3s
+2026-11-25 16:36:45 |   [pymupdf_plain 51/170] arxiv_2611.33141v1: 33p 33 el 0.3s
+2026-11-25 16:36:45 |   [pymupdf_plain 52/170] wb_scanned_D735289: 53p 1 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 53/170] wb_scanned_D699048: 70p 69 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 54/170] wb_scanned_D735167: 124p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 55/170] wb_scanned_D740999: 106p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 56/170] wb_scanned_D741165: 114p 0 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 57/170] wb_slides_D40104746: 17p 17 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 58/170] wb_scanned_D725671: 94p 93 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 59/170] wb_slides_D40104748: 29p 29 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 60/170] wb_slides_D40104749: 31p 31 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 61/170] arxiv_2611.31334v1: 27p 27 el 0.7s
+2026-11-25 16:36:45 |   [pymupdf_plain 62/170] wb_slides_D16434534: 57p 56 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 63/170] worldbank_D26047732: 6p 6 el 0.0s
+2026-11-25 16:36:45 |   [pymupdf_plain 64/170] wb_scanned_D736021: 80p 80 el 0.1s
+2026-11-25 16:36:45 |   [pymupdf_plain 65/170] worldbank_D26211730: 41p 41 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 66/170] worldbank_D26148431: 109p 107 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 67/170] worldbank_D26010807: 79p 79 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 68/170] worldbank_D26243858: 35p 35 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 69/170] worldbank_D26088248: 36p 32 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 70/170] worldbank_D26445760: 2p 2 el 0.0s
+2026-11-25 16:36:46 |   [pymupdf_plain 71/170] worldbank_D25857526: 80p 77 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 72/170] worldbank_D26216881: 44p 38 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 73/170] worldbank_D26292421: 33p 32 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 74/170] worldbank_D26853939: 32p 28 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 75/170] worldbank_D26918854: 50p 49 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 76/170] worldbank_D26987840: 24p 24 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 77/170] worldbank_D26898336: 102p 98 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 78/170] worldbank_D26379494: 80p 75 el 0.3s
+2026-11-25 16:36:46 |   [pymupdf_plain 79/170] worldbank_D26497906: 88p 87 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 80/170] worldbank_D27167526: 28p 28 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 81/170] worldbank_D26920645: 67p 67 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 82/170] worldbank_D26431781: 80p 76 el 0.4s
+2026-11-25 16:36:46 |   [pymupdf_plain 83/170] worldbank_D27005556: 42p 39 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 84/170] worldbank_D26996587: 52p 45 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 85/170] worldbank_D27563830: 80p 77 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 86/170] worldbank_D27575548: 56p 52 el 0.1s
+2026-11-25 16:36:46 |   [pymupdf_plain 87/170] fb_ADOBE_2015_10K: 116p 116 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 88/170] fb_ADOBE_2016_10K: 112p 112 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 89/170] fb_ACTIVISIONBLIZZARD_2019_10K: 198p 198 el 0.3s
+2026-11-25 16:36:46 |   [pymupdf_plain 90/170] fb_ADOBE_2017_10K: 107p 107 el 0.2s
+2026-11-25 16:36:46 |   [pymupdf_plain 91/170] fb_3M_2018_10K: 160p 160 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 92/170] fb_ADOBE_2022_10K: 99p 99 el 0.2s
+2026-11-25 16:36:47 |   [pymupdf_plain 93/170] fb_3M_2023Q2_10Q: 92p 92 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 94/170] fb_AMCOR_2022_8K_dated-2022-07-01: 9p 9 el 0.0s
+2026-11-25 16:36:47 |   [pymupdf_plain 95/170] fb_3M_2022_10K: 252p 252 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 96/170] fb_AMAZON_2019_10K: 83p 83 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 97/170] fb_AMCOR_2023Q4_EARNINGS: 14p 14 el 0.0s
+2026-11-25 16:36:47 |   [pymupdf_plain 98/170] fb_AMAZON_2017_10K: 85p 85 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 99/170] fb_AMCOR_2023Q2_10Q: 57p 57 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 100/170] fb_AMCOR_2020_10K: 195p 185 el 0.3s
+2026-11-25 16:36:47 |   [pymupdf_plain 101/170] fb_AMCOR_2023_10K: 156p 156 el 0.3s
+2026-11-25 16:36:47 |   [pymupdf_plain 102/170] fb_AES_2022_10K: 257p 255 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 103/170] fb_AMD_2015_10K: 215p 215 el 0.4s
+2026-11-25 16:36:47 |   [pymupdf_plain 104/170] fb_AMERICANEXPRESS_2022_10K: 260p 260 el 0.4s
+2026-11-25 16:36:47 |   [pymupdf_plain 105/170] fb_AMERICANWATERWORKS_2020_10K: 152p 152 el 0.2s
+2026-11-25 16:36:47 |   [pymupdf_plain 106/170] fb_AMD_2022_10K: 121p 121 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 107/170] fb_BESTBUY_2024Q2_10Q: 30p 30 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 108/170] fb_BESTBUY_2017_10K: 109p 108 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 109/170] fb_AMERICANWATERWORKS_2021_10K: 181p 177 el 0.3s
+2026-11-25 16:36:47 |   [pymupdf_plain 110/170] fb_BESTBUY_2023_10K: 75p 75 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 111/170] fb_BESTBUY_2019_10K: 107p 105 el 0.1s
+2026-11-25 16:36:47 |   [pymupdf_plain 112/170] fb_BLOCK_2016_10K: 121p 121 el 0.2s
+2026-11-25 16:36:47 |   [pymupdf_plain 113/170] fb_BOEING_2018_10K: 136p 136 el 0.2s
+2026-11-25 16:36:47 |   [pymupdf_plain 114/170] fb_AMERICANWATERWORKS_2022_10K: 306p 306 el 0.5s
+2026-11-25 16:36:47 |   [pymupdf_plain 115/170] fb_BLOCK_2020_10K: 158p 158 el 0.2s
+2026-11-25 16:36:48 |   [pymupdf_plain 116/170] fb_BOEING_2022_10K: 190p 189 el 0.3s
+2026-11-25 16:36:48 |   [pymupdf_plain 117/170] fb_CORNING_2020_10K: 138p 138 el 0.2s
+2026-11-25 16:36:48 |   [pymupdf_plain 118/170] fb_CORNING_2021_10K: 125p 125 el 0.2s
+2026-11-25 16:36:48 |   [pymupdf_plain 119/170] fb_CORNING_2022_10K: 159p 159 el 0.3s
+2026-11-25 16:36:48 |   [pymupdf_plain 120/170] fb_COSTCO_2021_10K: 76p 76 el 0.1s
+2026-11-25 16:36:48 |   [pymupdf_plain 121/170] fb_FOOTLOCKER_2022_8K_dated-2022-05-20: 4p 4 el 0.0s
+2026-11-25 16:36:48 |   [pymupdf_plain 122/170] fb_COCACOLA_2017_10K: 197p 197 el 0.6s
+2026-11-25 16:36:48 |   [pymupdf_plain 123/170] fb_FOOTLOCKER_2022_8K_dated_2022-08-19: 31p 31 el 0.1s
+2026-11-25 16:36:48 |   [pymupdf_plain 124/170] fb_GENERALMILLS_2019_10K: 140p 140 el 0.2s
+2026-11-25 16:36:48 |   [pymupdf_plain 125/170] fb_GENERALMILLS_2020_10K: 127p 127 el 0.3s
+2026-11-25 16:36:48 |   [pymupdf_plain 126/170] fb_CVSHEALTH_2022_10K: 213p 212 el 0.4s
+2026-11-25 16:36:48 |   [pymupdf_plain 127/170] fb_JOHNSON_JOHNSON_2022Q4_EARNINGS: 24p 24 el 0.1s
+2026-11-25 16:36:48 |   [pymupdf_plain 128/170] fb_CVSHEALTH_2018_10K: 392p 390 el 0.5s
+2026-11-25 16:36:48 |   [pymupdf_plain 129/170] fb_COCACOLA_2021_10K: 183p 183 el 1.0s
+2026-11-25 16:36:48 |   [pymupdf_plain 130/170] fb_JOHNSON_JOHNSON_2023Q2_EARNINGS: 24p 24 el 0.1s
+2026-11-25 16:36:48 |   [pymupdf_plain 131/170] fb_GENERALMILLS_2022_10K: 127p 119 el 0.3s
+2026-11-25 16:36:48 |   [pymupdf_plain 132/170] fb_COCACOLA_2022_10K: 183p 183 el 1.0s
+2026-11-25 16:36:49 |   [pymupdf_plain 133/170] fb_JOHNSON_JOHNSON_2023_8K_dated-2023-08-30: 27p 27 el 0.2s
+2026-11-25 16:36:49 |   [pymupdf_plain 134/170] fb_JPMORGAN_2021Q1_10Q: 179p 179 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 135/170] fb_JPMORGAN_2022Q2_10Q: 197p 197 el 0.4s
+2026-11-25 16:36:49 |   [pymupdf_plain 136/170] fb_KRAFTHEINZ_2019_10K: 152p 152 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 137/170] fb_JOHNSON_JOHNSON_2022_10K: 151p 151 el 0.5s
+2026-11-25 16:36:49 |   [pymupdf_plain 138/170] fb_JPMORGAN_2023Q2_10Q: 217p 217 el 0.4s
+2026-11-25 16:36:49 |   [pymupdf_plain 139/170] fb_LOCKHEEDMARTIN_2020_10K: 132p 132 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 140/170] fb_MGMRESORTS_2022Q4_EARNINGS: 15p 15 el 0.1s
+2026-11-25 16:36:49 |   [pymupdf_plain 141/170] fb_LOCKHEEDMARTIN_2022_10K: 130p 130 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 142/170] fb_LOCKHEEDMARTIN_2021_10K: 136p 136 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 143/170] fb_MGMRESORTS_2018_10K: 188p 187 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 144/170] fb_MGMRESORTS_2020_10K: 150p 150 el 0.3s
+2026-11-25 16:36:49 |   [pymupdf_plain 145/170] fb_MGMRESORTS_2023Q2_10Q: 62p 62 el 0.1s
+2026-11-25 16:36:49 |   [pymupdf_plain 146/170] fb_JPMORGAN_2022_10K: 382p 382 el 0.8s
+2026-11-25 16:36:49 |   [pymupdf_plain 147/170] fb_MICROSOFT_2016_10K: 121p 121 el 0.2s
+2026-11-25 16:36:49 |   [pymupdf_plain 148/170] fb_NETFLIX_2015_10K: 72p 72 el 0.1s
+2026-11-25 16:36:49 |   [pymupdf_plain 149/170] fb_NETFLIX_2017_10K: 73p 73 el 0.1s
+2026-11-25 16:36:49 |   [pymupdf_plain 150/170] fb_MICROSOFT_2023_10K: 116p 115 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 151/170] fb_MGMRESORTS_2022_10K: 220p 220 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 152/170] fb_NIKE_2018_10K: 97p 97 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 153/170] fb_NIKE_2019_10K: 104p 104 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 154/170] fb_NIKE_2021_10K: 109p 109 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 155/170] fb_PEPSICO_2023_8K_dated-2023-05-05: 5p 5 el 0.0s
+2026-11-25 16:36:50 |   [pymupdf_plain 156/170] fb_NIKE_2023_10K: 106p 106 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 157/170] fb_PEPSICO_2023Q1_EARNINGS: 16p 16 el 0.0s
+2026-11-25 16:36:50 |   [pymupdf_plain 158/170] fb_Pfizer_2023Q2_10Q: 72p 71 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 159/170] fb_ULTABEAUTY_2023Q4_EARNINGS: 9p 9 el 0.0s
+2026-11-25 16:36:50 |   [pymupdf_plain 160/170] fb_PAYPAL_2022_10K: 134p 134 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 161/170] fb_PFIZER_2021_10K: 143p 143 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 162/170] fb_PEPSICO_2021_10K: 549p 549 el 0.4s
+2026-11-25 16:36:50 |   [pymupdf_plain 163/170] fb_PEPSICO_2023_8K_dated-2023-05-30: 172p 172 el 0.4s
+2026-11-25 16:36:50 |   [pymupdf_plain 164/170] fb_VERIZON_2021_10K: 120p 120 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 165/170] fb_VERIZON_2022_10K: 124p 124 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 166/170] fb_ULTABEAUTY_2023_10K: 105p 105 el 0.5s
+2026-11-25 16:36:50 |   [pymupdf_plain 167/170] fb_WALMART_2019_10K: 155p 126 el 0.2s
+2026-11-25 16:36:50 |   [pymupdf_plain 168/170] fb_WALMART_2018_10K: 304p 303 el 0.3s
+2026-11-25 16:36:50 |   [pymupdf_plain 169/170] fb_WALMART_2020_10K: 170p 169 el 0.3s
+2026-11-25 16:36:51 |   [pymupdf_plain 170/170] fb_PEPSICO_2022_10K: 503p 503 el 0.9s
+2026-11-25 16:36:51 | pymupdf_plain: wall 6s
+2026-11-25 16:36:51 | ragevals: 170 docs, 170 to parse with 6 workers
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+2026-11-25 16:36:52 |   [ragevals 1/170] arxiv_2611.30735v1: 32p 784 el 1.5s
+2026-11-25 16:36:52 |   [ragevals 2/170] arxiv_2611.29703v1: 23p 1019 el 1.9s
+2026-11-25 16:36:53 |   [ragevals 3/170] arxiv_2611.30182v1: 7p 82 el 2.7s
+2026-11-25 16:36:55 |   [ragevals 4/170] arxiv_2611.30408v1: 15p 555 el 4.3s
+2026-11-25 16:36:59 |   [ragevals 5/170] arxiv_2611.30920v1: 19p 434 el 8.8s
+2026-11-25 16:37:00 |   [ragevals 6/170] arxiv_2611.31448v1: 23p 293 el 6.4s
+2026-11-25 16:37:05 |   [ragevals 7/170] arxiv_2611.31860v1: 18p 234 el 5.0s
+2026-11-25 16:37:05 |   [ragevals 8/170] arxiv_2611.30198v1: 16p 297 el 14.3s
+2026-11-25 16:37:05 |   [ragevals 9/170] arxiv_2611.31564v1: 32p 464 el 10.0s
+2026-11-25 16:37:08 |   [ragevals 10/170] arxiv_2611.32091v1: 31p 393 el 3.0s
+2026-11-25 16:37:08 |   [ragevals 11/170] arxiv_2611.32420v1: 5p 65 el 3.0s
+2026-11-25 16:37:08 |   [ragevals 12/170] arxiv_2611.32139v1: 21p 221 el 3.1s
+2026-11-25 16:37:13 |   [ragevals 13/170] arxiv_2611.32703v1: 8p 494 el 4.8s
+2026-11-25 16:37:13 |   [ragevals 14/170] arxiv_2611.31613v1: 23p 482 el 14.0s
+2026-11-25 16:37:14 |   [ragevals 15/170] arxiv_2611.32679v1: 13p 1172 el 6.1s
+2026-11-25 16:37:14 |   [ragevals 16/170] arxiv_2611.32589v1: 21p 515 el 6.7s
+2026-11-25 16:37:14 |   [ragevals 17/170] arxiv_2611.32814v1: 14p 304 el 1.6s
+2026-11-25 16:37:15 |   [ragevals 18/170] arxiv_2611.32882v1: 10p 413 el 2.1s
+2026-11-25 16:37:16 |   [ragevals 19/170] arxiv_2611.32888v1: 22p 376 el 2.0s
+2026-11-25 16:37:17 |   [ragevals 20/170] arxiv_2611.32947v1: 29p 1380 el 1.8s
+2026-11-25 16:37:18 |   [ragevals 21/170] arxiv_2611.32928v1: 13p 938 el 3.4s
+2026-11-25 16:37:18 |   [ragevals 22/170] arxiv_2611.32913v1: 24p 1001 el 4.0s
+2026-11-25 16:37:19 |   [ragevals 23/170] arxiv_2611.33104v1: 14p 78 el 1.0s
+2026-11-25 16:37:20 |   [ragevals 24/170] arxiv_2611.31322v1: 27p 313 el 27.6s
+2026-11-25 16:37:20 |   [ragevals 25/170] arxiv_2611.33094v1: 37p 863 el 2.0s
+2026-11-25 16:37:20 |   [ragevals 26/170] arxiv_2611.33050v1: 25p 345 el 3.0s
+2026-11-25 16:37:21 |   [ragevals 27/170] arxiv_2611.33133v1: 11p 177 el 1.0s
+2026-11-25 16:37:23 |   [ragevals 28/170] arxiv_2611.33111v1: 22p 354 el 3.7s
+2026-11-25 16:37:26 |   [ragevals 29/170] arxiv_2611.33158v1: 11p 245 el 3.2s
+2026-11-25 16:37:26 |   [ragevals 30/170] arxiv_2611.33130v1: 40p 563 el 6.7s
+2026-11-25 16:37:27 |   [ragevals 31/170] owid_annual-co2-emissions-per-country: 1p 1 el 1.0s
+2026-11-25 16:37:28 |   [ragevals 32/170] owid_child-mortality: 1p 1 el 1.2s
+2026-11-25 16:37:28 |   [ragevals 33/170] arxiv_2611.33151v1: 38p 864 el 7.2s
+2026-11-25 16:37:29 |   [ragevals 34/170] owid_children-born-per-woman: 1p 1 el 1.3s
+2026-11-25 16:37:29 |   [ragevals 35/170] owid_co-emissions-per-capita: 1p 1 el 1.6s
+2026-11-25 16:37:30 |   [ragevals 36/170] owid_gdp-per-capita-worldbank: 1p 1 el 1.6s
+2026-11-25 16:37:30 |   [ragevals 37/170] owid_life-expectancy: 1p 1 el 1.0s
+2026-11-25 16:37:30 |   [ragevals 38/170] arxiv_2611.33141v1: 33p 544 el 9.3s
+2026-11-25 16:37:30 |   [ragevals 39/170] owid_military-spending-as-a-share-of-gdp-sipri: 1p 1 el 1.0s
+2026-11-25 16:37:31 |   [ragevals 40/170] owid_per-capita-energy-use: 1p 1 el 1.0s
+2026-11-25 16:37:31 |   [ragevals 41/170] owid_population: 1p 1 el 1.4s
+2026-11-25 16:37:31 |   [ragevals 42/170] owid_share-electricity-renewables: 1p 1 el 0.8s
+2026-11-25 16:37:32 |   [ragevals 43/170] owid_share-of-individuals-using-the-internet: 1p 1 el 1.5s
+2026-11-25 16:37:32 |   [ragevals 44/170] owid_share-of-population-urban: 1p 1 el 1.0s
+2026-11-25 16:37:32 |   [ragevals 45/170] owid_literacy-rate: 1p 1 el 3.1s
+2026-11-25 16:37:33 |   [ragevals 46/170] owid_share-of-population-in-extreme-poverty: 1p 1 el 1.9s
+2026-11-25 16:37:33 |   [ragevals 47/170] arxiv_2611.32960v1: 17p 175 el 16.9s
+2026-11-25 16:37:34 |   [ragevals 48/170] owid_temperature-anomaly: 1p 1 el 1.5s
+2026-11-25 16:37:36 |   [ragevals 49/170] wb_scanned_D32720069: 58p 581 el 3.2s
+2026-11-25 16:37:38 |   [ragevals 50/170] wb_scanned_D1778650: 130p 2043 el 5.9s
+2026-11-25 16:37:39 |   [ragevals 51/170] arxiv_2611.31334v1: 27p 637 el 46.2s
+2026-11-25 16:37:39 |   [ragevals 52/170] wb_scanned_D725671: 94p 1180 el 5.7s
+2026-11-25 16:37:41 |   [ragevals 53/170] wb_scanned_D699048: 70p 909 el 8.2s
+2026-11-25 16:37:44 |   [ragevals 54/170] wb_scanned_D1558659: 106p 1509 el 11.9s
+2026-11-25 16:37:45 |   [ragevals 55/170] wb_scanned_D736021: 80p 1096 el 6.3s
+2026-11-25 16:37:52 |   [ragevals 56/170] wb_slides_D40104746: 17p 177 el 7.5s
+2026-11-25 16:37:53 |   [ragevals 57/170] wb_slides_D40104748: 29p 112 el 0.7s
+2026-11-25 16:38:03 |   [ragevals 58/170] wb_slides_D40104749: 31p 479 el 10.0s
+2026-11-25 16:38:19 |   [ragevals 59/170] worldbank_D25857526: 80p 953 el 15.6s
+2026-11-25 16:38:29 |   [ragevals 60/170] wb_slides_D16434534: 57p 537 el 45.1s
+2026-11-25 16:38:30 |   [ragevals 61/170] worldbank_D26047732: 6p 53 el 0.4s
+2026-11-25 16:38:36 |   [ragevals 62/170] worldbank_D26010807: 79p 1660 el 17.4s
+2026-11-25 16:38:37 |   [ragevals 63/170] worldbank_D26088248: 36p 475 el 7.4s
+2026-11-25 16:38:41 |   [ragevals 64/170] worldbank_D26211730: 41p 200 el 3.7s
+2026-11-25 16:38:57 |   [ragevals 65/170] worldbank_D26216881: 44p 917 el 15.9s
+2026-11-25 16:39:06 |   [ragevals 66/170] worldbank_D26243858: 35p 531 el 9.7s
+2026-11-25 16:39:12 |   [ragevals 67/170] worldbank_D26148431: 109p 726 el 35.8s
+2026-11-25 16:39:13 |   [ragevals 68/170] worldbank_D26292421: 33p 475 el 6.2s
+2026-11-25 16:39:38 |   [ragevals 69/170] worldbank_D26431781: 80p 749 el 25.4s
+2026-11-25 16:39:40 |   [ragevals 70/170] worldbank_D26445760: 2p 23 el 1.8s
+2026-11-25 16:40:01 |   [ragevals 71/170] worldbank_D26497906: 88p 943 el 21.0s
+2026-11-25 16:40:06 |   [ragevals 72/170] worldbank_D26853939: 32p 297 el 5.5s
+2026-11-25 16:40:24 |   [ragevals 73/170] worldbank_D26898336: 102p 674 el 17.9s
+2026-11-25 16:40:37 |   [ragevals 74/170] worldbank_D26918854: 50p 439 el 13.0s
+2026-11-25 16:40:40 |   [ragevals 75/170] worldbank_D26379494: 80p 3259 el 88.3s
+2026-11-25 16:40:44 |   [ragevals 76/170] worldbank_D26987840: 24p 183 el 3.9s
+2026-11-25 16:40:54 |   [ragevals 77/170] worldbank_D26996587: 52p 1271 el 9.5s
+2026-11-25 16:41:02 |   [ragevals 78/170] worldbank_D27005556: 42p 595 el 8.5s
+2026-11-25 16:41:07 |   [ragevals 79/170] worldbank_D26920645: 67p 1577 el 29.4s
+2026-11-25 16:41:11 |   [ragevals 80/170] worldbank_D27167526: 28p 255 el 8.7s
+2026-11-25 16:41:20 |   [ragevals 81/170] worldbank_D27575548: 56p 862 el 8.5s
+2026-11-25 16:41:39 |   [ragevals 82/170] wb_scanned_D735289: 53p 53 el 240.7s
+2026-11-25 16:41:48 |   [ragevals 83/170] worldbank_D27563830: 80p 2247 el 41.2s
+2026-11-25 16:42:11 |   [ragevals 84/170] fb_3M_2018_10K: 160p 925 el 50.9s
+2026-11-25 16:42:30 |   [ragevals 85/170] fb_3M_2023Q2_10Q: 92p 1476 el 41.4s
+2026-11-25 16:42:39 |   [ragevals 86/170] fb_ACTIVISIONBLIZZARD_2019_10K: 198p 3431 el 28.1s
+2026-11-25 16:42:40 |   [ragevals 87/170] fb_3M_2022_10K: 252p 3229 el 60.7s
+2026-11-25 16:42:44 |   [ragevals 88/170] fb_ADOBE_2015_10K: 116p 1968 el 14.3s
+2026-11-25 16:42:55 |   [ragevals 89/170] fb_ADOBE_2022_10K: 99p 1602 el 10.9s
+2026-11-25 16:42:57 |   [ragevals 90/170] fb_ADOBE_2016_10K: 112p 1946 el 18.6s
+2026-11-25 16:42:58 |   [ragevals 91/170] fb_ADOBE_2017_10K: 107p 1907 el 18.2s
+2026-11-25 16:43:14 |   [ragevals 92/170] fb_AMAZON_2019_10K: 83p 1753 el 15.4s
+2026-11-25 16:43:15 |   [ragevals 93/170] fb_AMAZON_2017_10K: 85p 1768 el 17.7s
+2026-11-25 16:43:16 |   [ragevals 94/170] fb_AMCOR_2022_8K_dated-2022-07-01: 9p 67 el 0.6s
+2026-11-25 16:43:33 |   [ragevals 95/170] fb_AMCOR_2023Q2_10Q: 57p 538 el 17.0s
+2026-11-25 16:43:37 |   [ragevals 96/170] fb_AMCOR_2023Q4_EARNINGS: 14p 200 el 3.9s
+2026-11-25 16:44:11 |   [ragevals 97/170] fb_AMCOR_2023_10K: 156p 1668 el 34.0s
+2026-11-25 16:44:52 |   [ragevals 98/170] fb_AMD_2015_10K: 215p 2637 el 41.4s
+2026-11-25 16:45:04 |   [ragevals 99/170] fb_AES_2022_10K: 257p 3137 el 129.6s
+2026-11-25 16:45:16 |   [ragevals 100/170] fb_AMD_2022_10K: 121p 1625 el 23.6s
+2026-11-25 16:45:47 |   [ragevals 101/170] wb_scanned_D741165: 114p 114 el 486.4s
+2026-11-25 16:45:52 |   [ragevals 102/170] fb_AMCOR_2020_10K: 195p 2028 el 158.7s
+2026-11-25 16:46:03 |   [ragevals 103/170] fb_AMERICANWATERWORKS_2020_10K: 152p 1856 el 47.3s
+2026-11-25 16:46:14 |   [ragevals 104/170] fb_AMERICANEXPRESS_2022_10K: 260p 3326 el 69.7s
+2026-11-25 16:46:16 |   [ragevals 105/170] wb_scanned_D735167: 124p 124 el 520.1s
+2026-11-25 16:46:30 |   [ragevals 106/170] fb_BESTBUY_2017_10K: 109p 2292 el 27.0s
+2026-11-25 16:46:38 |   [ragevals 107/170] fb_BESTBUY_2019_10K: 107p 2333 el 24.2s
+2026-11-25 16:46:45 |   [ragevals 108/170] fb_AMERICANWATERWORKS_2022_10K: 306p 3364 el 52.4s
+2026-11-25 16:46:56 |   [ragevals 109/170] fb_AMERICANWATERWORKS_2021_10K: 181p 2055 el 68.1s
+2026-11-25 16:47:01 |   [ragevals 110/170] fb_BESTBUY_2024Q2_10Q: 30p 376 el 31.1s
+2026-11-25 16:47:03 |   [ragevals 111/170] fb_BLOCK_2016_10K: 121p 2051 el 24.8s
+2026-11-25 16:47:08 |   [ragevals 112/170] fb_BESTBUY_2023_10K: 75p 998 el 51.4s
+2026-11-25 16:47:19 |   [ragevals 113/170] fb_BOEING_2018_10K: 136p 2698 el 23.7s
+2026-11-25 16:47:24 |   [ragevals 114/170] fb_BLOCK_2020_10K: 158p 1696 el 39.1s
+2026-11-25 16:47:29 |   [ragevals 115/170] fb_BOEING_2022_10K: 190p 2409 el 28.0s
+2026-11-25 16:47:37 |   [ragevals 116/170] wb_scanned_D740999: 106p 105 el 597.8s
+2026-11-25 16:47:47 |   [ragevals 117/170] fb_COCACOLA_2017_10K: 197p 3017 el 43.7s
+2026-11-25 16:47:53 |   [ragevals 118/170] fb_COCACOLA_2021_10K: 183p 2322 el 45.4s
+2026-11-25 16:47:59 |   [ragevals 119/170] fb_COSTCO_2021_10K: 76p 987 el 12.0s
+2026-11-25 16:48:04 |   [ragevals 120/170] fb_CORNING_2020_10K: 138p 773 el 39.7s
+2026-11-25 16:48:04 |   [ragevals 121/170] fb_FOOTLOCKER_2022_8K_dated-2022-05-20: 4p 40 el 0.5s
+2026-11-25 16:48:06 |   [ragevals 122/170] fb_FOOTLOCKER_2022_8K_dated_2022-08-19: 31p 179 el 2.1s
+2026-11-25 16:48:07 |   [ragevals 123/170] fb_COCACOLA_2022_10K: 183p 2195 el 47.6s
+2026-11-25 16:48:24 |   [ragevals 124/170] fb_GENERALMILLS_2020_10K: 127p 1177 el 16.8s
+2026-11-25 16:48:40 |   [ragevals 125/170] fb_GENERALMILLS_2019_10K: 140p 2236 el 34.1s
+2026-11-25 16:48:43 |   [ragevals 126/170] fb_GENERALMILLS_2022_10K: 127p 140 el 19.5s
+2026-11-25 16:48:44 |   [ragevals 127/170] fb_CVSHEALTH_2018_10K: 392p 4799 el 50.5s
+2026-11-25 16:48:45 |   [ragevals 128/170] fb_JOHNSON_JOHNSON_2022Q4_EARNINGS: 24p 534 el 4.9s
+2026-11-25 16:48:48 |   [ragevals 129/170] fb_JOHNSON_JOHNSON_2023Q2_EARNINGS: 24p 244 el 4.0s
+2026-11-25 16:48:48 |   [ragevals 130/170] fb_CORNING_2022_10K: 159p 1698 el 70.6s
+2026-11-25 16:48:52 |   [ragevals 131/170] fb_CORNING_2021_10K: 125p 534 el 82.9s
+2026-11-25 16:48:53 |   [ragevals 132/170] fb_CVSHEALTH_2022_10K: 213p 2516 el 53.9s
+2026-11-25 16:48:54 |   [ragevals 133/170] fb_JOHNSON_JOHNSON_2023_8K_dated-2023-08-30: 27p 692 el 8.9s
+2026-11-25 16:49:16 |   [ragevals 134/170] fb_JPMORGAN_2021Q1_10Q: 179p 4376 el 28.5s
+2026-11-25 16:49:20 |   [ragevals 135/170] fb_JPMORGAN_2022Q2_10Q: 197p 4583 el 32.7s
+2026-11-25 16:49:29 |   [ragevals 136/170] fb_KRAFTHEINZ_2019_10K: 152p 3185 el 35.2s
+2026-11-25 16:49:31 |   [ragevals 137/170] fb_JPMORGAN_2023Q2_10Q: 217p 5047 el 37.7s
+2026-11-25 16:49:31 |   [ragevals 138/170] fb_JOHNSON_JOHNSON_2022_10K: 151p 1505 el 48.0s
+2026-11-25 16:49:49 |   [ragevals 139/170] fb_LOCKHEEDMARTIN_2020_10K: 132p 1553 el 32.9s
+2026-11-25 16:49:50 |   [ragevals 140/170] fb_LOCKHEEDMARTIN_2022_10K: 130p 1463 el 20.5s
+2026-11-25 16:49:53 |   [ragevals 141/170] fb_LOCKHEEDMARTIN_2021_10K: 136p 1554 el 32.3s
+2026-11-25 16:49:54 |   [ragevals 142/170] fb_MGMRESORTS_2022Q4_EARNINGS: 15p 162 el 4.4s
+2026-11-25 16:50:03 |   [ragevals 143/170] fb_JPMORGAN_2022_10K: 382p 7649 el 70.6s
+2026-11-25 16:50:13 |   [ragevals 144/170] fb_MGMRESORTS_2023Q2_10Q: 62p 988 el 20.0s
+2026-11-25 16:50:18 |   [ragevals 145/170] fb_MICROSOFT_2016_10K: 121p 2045 el 24.4s
+2026-11-25 16:50:24 |   [ragevals 146/170] fb_MICROSOFT_2023_10K: 116p 2103 el 21.5s
+2026-11-25 16:50:28 |   [ragevals 147/170] fb_NETFLIX_2015_10K: 72p 1417 el 15.1s
+2026-11-25 16:50:33 |   [ragevals 148/170] fb_MGMRESORTS_2022_10K: 220p 2495 el 43.2s
+2026-11-25 16:50:34 |   [ragevals 149/170] fb_NETFLIX_2017_10K: 73p 1429 el 16.4s
+2026-11-25 16:50:42 |   [ragevals 150/170] fb_MGMRESORTS_2020_10K: 150p 1580 el 71.0s
+2026-11-25 16:50:52 |   [ragevals 151/170] fb_NIKE_2023_10K: 106p 1479 el 17.4s
+2026-11-25 16:50:56 |   [ragevals 152/170] fb_NIKE_2021_10K: 109p 1530 el 22.7s
+2026-11-25 16:50:57 |   [ragevals 153/170] fb_NIKE_2018_10K: 97p 1730 el 32.1s
+2026-11-25 16:50:57 |   [ragevals 154/170] fb_NIKE_2019_10K: 104p 1737 el 28.9s
+2026-11-25 16:50:57 |   [ragevals 155/170] fb_PEPSICO_2023_8K_dated-2023-05-05: 5p 50 el 0.5s
+2026-11-25 16:50:59 |   [ragevals 156/170] fb_PEPSICO_2023Q1_EARNINGS: 16p 279 el 2.7s
+2026-11-25 16:51:01 |   [ragevals 157/170] fb_MGMRESORTS_2018_10K: 188p 1555 el 90.2s
+2026-11-25 16:51:13 |   [ragevals 158/170] fb_PEPSICO_2023_8K_dated-2023-05-30: 172p 1196 el 16.1s
+2026-11-25 16:51:15 |   [ragevals 159/170] fb_Pfizer_2023Q2_10Q: 72p 1637 el 13.9s
+2026-11-25 16:51:15 |   [ragevals 160/170] fb_ULTABEAUTY_2023Q4_EARNINGS: 9p 91 el 1.8s
+2026-11-25 16:51:23 |   [ragevals 161/170] fb_PAYPAL_2022_10K: 134p 1863 el 40.1s
+2026-11-25 16:51:30 |   [ragevals 162/170] fb_ULTABEAUTY_2023_10K: 105p 1318 el 15.3s
+2026-11-25 16:51:32 |   [ragevals 163/170] fb_VERIZON_2021_10K: 120p 1962 el 16.6s
+2026-11-25 16:51:37 |   [ragevals 164/170] fb_VERIZON_2022_10K: 124p 2055 el 14.7s
+2026-11-25 16:51:38 |   [ragevals 165/170] fb_PEPSICO_2021_10K: 549p 8687 el 45.9s
+2026-11-25 16:51:42 |   [ragevals 166/170] fb_PFIZER_2021_10K: 143p 2985 el 42.7s
+2026-11-25 16:51:49 |   [ragevals 167/170] fb_PEPSICO_2022_10K: 503p 7068 el 53.1s
+2026-11-25 16:52:08 |   [ragevals 168/170] fb_WALMART_2020_10K: 170p 2703 el 31.2s
+2026-11-25 16:52:11 |   [ragevals 169/170] fb_WALMART_2018_10K: 304p 3963 el 40.5s
+2026-11-25 16:53:41 |   [ragevals 170/170] fb_WALMART_2019_10K: 155p 2209 el 129.1s
+2026-11-25 16:53:41 | ragevals: wall 1011s
+=== s1_parse end rc=0 2026-11-25 16:53:41
+=== s1b_docling start 2026-11-25 16:53:41
+2026-11-25 16:53:42 | docling: 84 FinanceBench docs, 84 to parse, budget 150 min
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights:  79%|███████▊  | 606/770 [00:00<00:00, 6059.31it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 6275.86it/s]
+2026-11-25 16:54:52 |   [docling 1/84] fb_AMD_2022_10K: 121p 1176 el 67.4s
+2026-11-25 16:55:39,891 MatchingPostProcessor WARNING  12 of 56 pdf cells matched neither a row nor a column band of the 6x4 grid and were dropped from the table
+2026-11-25 16:55:40,567 MatchingPostProcessor WARNING  6 of 42 pdf cells matched neither a row nor a column band of the 2x8 grid and were dropped from the table
+2026-11-25 16:55:42,557 MatchingPostProcessor WARNING  14 of 63 pdf cells matched neither a row nor a column band of the 8x4 grid and were dropped from the table
+2026-11-25 16:55:46,808 MatchingPostProcessor WARNING  7 of 260 pdf cells matched neither a row nor a column band of the 23x8 grid and were dropped from the table
+2026-11-25 16:56:25,937 MatchingPostProcessor WARNING  47 of 296 pdf cells matched neither a row nor a column band of the 41x6 grid and were dropped from the table
+2026-11-25 16:56:34 |   [docling 2/84] fb_AMERICANEXPRESS_2022_10K: 260p 2244 el 102.7s
+2026-11-25 16:57:24,119 MatchingPostProcessor WARNING  1 of 79 pdf cells matched neither a row nor a column band of the 11x7 grid and were dropped from the table
+2026-11-25 16:57:45 |   [docling 3/84] fb_BOEING_2022_10K: 190p 1632 el 70.2s
+2026-11-25 16:58:53,341 MatchingPostProcessor WARNING  2 of 193 pdf cells matched neither a row nor a column band of the 21x5 grid and were dropped from the table
+2026-11-25 16:59:24,357 MatchingPostProcessor WARNING  1 of 172 pdf cells matched neither a row nor a column band of the 27x3 grid and were dropped from the table
+2026-11-25 16:59:35 |   [docling 4/84] fb_PEPSICO_2022_10K: 503p 2758 el 110.3s
+2026-11-25 17:00:39 |   [docling 5/84] fb_AMCOR_2023_10K: 156p 1414 el 63.6s
+2026-11-25 17:00:42,335 MatchingPostProcessor WARNING  1 of 70 pdf cells matched neither a row nor a column band of the 5x5 grid and were dropped from the table
+2026-11-25 17:00:44 |   [docling 6/84] fb_ULTABEAUTY_2023Q4_EARNINGS: 9p 86 el 5.7s
+2026-11-25 17:00:57,959 MatchingPostProcessor WARNING  61 of 566 pdf cells matched neither a row nor a column band of the 6x5 grid and were dropped from the table
+2026-11-25 17:01:14,958 MatchingPostProcessor WARNING  1 of 30 pdf cells matched neither a row nor a column band of the 5x4 grid and were dropped from the table
+2026-11-25 17:01:42,282 MatchingPostProcessor WARNING  2 of 479 pdf cells matched neither a row nor a column band of the 44x6 grid and were dropped from the table
+2026-11-25 17:02:15 |   [docling 7/84] fb_3M_2022_10K: 252p 2568 el 90.2s
+2026-11-25 17:02:25,640 MatchingPostProcessor WARNING  4 of 296 pdf cells matched neither a row nor a column band of the 37x4 grid and were dropped from the table
+2026-11-25 17:03:06 |   [docling 8/84] fb_3M_2023Q2_10Q: 92p 849 el 51.7s
+2026-11-25 17:04:02,216 MatchingPostProcessor WARNING  50 of 422 pdf cells matched neither a row nor a column band of the 4x4 grid and were dropped from the table
+2026-11-25 17:04:42,225 MatchingPostProcessor WARNING  1 of 18 pdf cells matched neither a row nor a column band of the 3x4 grid and were dropped from the table
+2026-11-25 17:05:40 |   [docling 9/84] fb_AES_2022_10K: 257p 2297 el 153.7s
+2026-11-25 17:06:22 |   [docling 10/84] fb_BESTBUY_2023_10K: 75p 1050 el 41.4s
+2026-11-25 17:06:43 |   [docling 11/84] fb_BESTBUY_2024Q2_10Q: 30p 377 el 21.5s
+2026-11-25 17:08:09 |   [docling 12/84] fb_CVSHEALTH_2022_10K: 213p 2481 el 85.7s
+2026-11-25 17:08:44,801 MatchingPostProcessor WARNING  1 of 353 pdf cells matched neither a row nor a column band of the 40x8 grid and were dropped from the table
+2026-11-25 17:09:20 |   [docling 13/84] fb_JOHNSON_JOHNSON_2022_10K: 151p 1745 el 70.9s
+2026-11-25 17:09:23,612 MatchingPostProcessor WARNING  1 of 192 pdf cells matched neither a row nor a column band of the 31x6 grid and were dropped from the table
+2026-11-25 17:09:49 |   [docling 14/84] fb_JOHNSON_JOHNSON_2023_8K_dated-2023-08-30: 27p 163 el 29.2s
+2026-11-25 17:09:58 |   [docling 15/84] fb_MGMRESORTS_2022Q4_EARNINGS: 15p 135 el 8.9s
+2026-11-25 17:10:56,556 MatchingPostProcessor WARNING  9 of 44 pdf cells matched neither a row nor a column band of the 8x2 grid and were dropped from the table
+2026-11-25 17:11:31 |   [docling 16/84] fb_PFIZER_2021_10K: 143p 2129 el 93.3s
+2026-11-25 17:12:07,129 MatchingPostProcessor WARNING  1 of 85 pdf cells matched neither a row nor a column band of the 6x9 grid and were dropped from the table
+2026-11-25 17:12:17,252 MatchingPostProcessor WARNING  9 of 236 pdf cells matched neither a row nor a column band of the 26x3 grid and were dropped from the table
+2026-11-25 17:12:21 |   [docling 17/84] fb_Pfizer_2023Q2_10Q: 72p 1061 el 49.7s
+2026-11-25 17:13:23 |   [docling 18/84] fb_VERIZON_2022_10K: 124p 1519 el 62.0s
+2026-11-25 17:14:29,838 MatchingPostProcessor WARNING  4 of 107 pdf cells matched neither a row nor a column band of the 14x6 grid and were dropped from the table
+2026-11-25 17:14:50 |   [docling 19/84] fb_3M_2018_10K: 160p 1483 el 87.1s
+2026-11-25 17:15:53 |   [docling 20/84] fb_ACTIVISIONBLIZZARD_2019_10K: 198p 1865 el 62.8s
+2026-11-25 17:16:32 |   [docling 21/84] fb_ADOBE_2022_10K: 99p 1225 el 38.4s
+2026-11-25 17:17:04,133 MatchingPostProcessor WARNING  2 of 124 pdf cells matched neither a row nor a column band of the 24x2 grid and were dropped from the table
+2026-11-25 17:17:08 |   [docling 22/84] fb_AMAZON_2017_10K: 85p 897 el 36.0s
+2026-11-25 17:17:20 |   [docling 23/84] fb_AMCOR_2023Q4_EARNINGS: 14p 173 el 12.5s
+2026-11-25 17:17:25,715 MatchingPostProcessor WARNING  1 of 183 pdf cells matched neither a row nor a column band of the 24x3 grid and were dropped from the table
+2026-11-25 17:18:22 |   [docling 24/84] fb_BLOCK_2020_10K: 158p 1307 el 62.0s
+2026-11-25 17:18:39,080 MatchingPostProcessor WARNING  6 of 29 pdf cells matched neither a row nor a column band of the 2x6 grid and were dropped from the table
+2026-11-25 17:18:40,399 MatchingPostProcessor WARNING  2 of 23 pdf cells matched neither a row nor a column band of the 4x2 grid and were dropped from the table
+2026-11-25 17:19:15,223 MatchingPostProcessor WARNING  5 of 29 pdf cells matched neither a row nor a column band of the 2x6 grid and were dropped from the table
+2026-11-25 17:19:26 |   [docling 25/84] fb_CORNING_2022_10K: 159p 1589 el 64.1s
+2026-11-25 17:20:36 |   [docling 26/84] fb_GENERALMILLS_2020_10K: 127p 1466 el 69.9s
+2026-11-25 17:20:50,525 MatchingPostProcessor WARNING  1 of 101 pdf cells matched neither a row nor a column band of the 20x5 grid and were dropped from the table
+2026-11-25 17:20:53,543 MatchingPostProcessor WARNING  1 of 117 pdf cells matched neither a row nor a column band of the 23x5 grid and were dropped from the table
+2026-11-25 17:20:54,439 MatchingPostProcessor WARNING  1 of 117 pdf cells matched neither a row nor a column band of the 23x5 grid and were dropped from the table
+2026-11-25 17:20:58,164 MatchingPostProcessor WARNING  1 of 116 pdf cells matched neither a row nor a column band of the 23x5 grid and were dropped from the table
+2026-11-25 17:21:08 |   [docling 27/84] fb_JOHNSON_JOHNSON_2022Q4_EARNINGS: 24p 761 el 31.9s
+2026-11-25 17:22:20,574 MatchingPostProcessor WARNING  8 of 245 pdf cells matched neither a row nor a column band of the 4x4 grid and were dropped from the table
+2026-11-25 17:22:24,667 MatchingPostProcessor WARNING  1 of 375 pdf cells matched neither a row nor a column band of the 55x3 grid and were dropped from the table
+2026-11-25 17:24:11 |   [docling 28/84] fb_JPMORGAN_2021Q1_10Q: 179p 2336 el 182.7s
+2026-11-25 17:24:23 |   [docling 29/84] fb_PEPSICO_2023Q1_EARNINGS: 16p 143 el 12.1s
+2026-11-25 17:24:44 |   [docling 30/84] fb_PEPSICO_2023_8K_dated-2023-05-30: 172p 1373 el 21.2s
+2026-11-25 17:25:18 |   [docling 31/84] fb_ULTABEAUTY_2023_10K: 105p 1013 el 33.7s
+2026-11-25 17:26:21 |   [docling 32/84] fb_VERIZON_2021_10K: 120p 1506 el 62.9s
+2026-11-25 17:27:05,849 MatchingPostProcessor WARNING  3 of 85 pdf cells matched neither a row nor a column band of the 16x3 grid and were dropped from the table
+2026-11-25 17:27:16 |   [docling 33/84] fb_ADOBE_2015_10K: 116p 1266 el 54.7s
+2026-11-25 17:27:21,950 MatchingPostProcessor WARNING  2 of 669 pdf cells matched neither a row nor a column band of the 4x3 grid and were dropped from the table
+2026-11-25 17:28:08 |   [docling 34/84] fb_ADOBE_2016_10K: 112p 1304 el 52.4s
+2026-11-25 17:28:58 |   [docling 35/84] fb_ADOBE_2017_10K: 107p 1283 el 50.1s
+2026-11-25 17:29:32 |   [docling 36/84] fb_AMAZON_2019_10K: 83p 919 el 34.1s
+2026-11-25 17:30:51 |   [docling 37/84] fb_AMCOR_2020_10K: 195p 1494 el 78.9s
+2026-11-25 17:30:53 |   [docling 38/84] fb_AMCOR_2022_8K_dated-2022-07-01: 9p 116 el 1.7s
+2026-11-25 17:31:24,958 MatchingPostProcessor WARNING  6 of 57 pdf cells matched neither a row nor a column band of the 8x2 grid and were dropped from the table
+2026-11-25 17:31:26,859 MatchingPostProcessor WARNING  3 of 38 pdf cells matched neither a row nor a column band of the 3x3 grid and were dropped from the table
+2026-11-25 17:31:29 |   [docling 39/84] fb_AMCOR_2023Q2_10Q: 57p 449 el 35.7s
+2026-11-25 17:31:39,271 MatchingPostProcessor WARNING  1 of 70 pdf cells matched neither a row nor a column band of the 12x5 grid and were dropped from the table
+2026-11-25 17:32:14,575 MatchingPostProcessor WARNING  2 of 54 pdf cells matched neither a row nor a column band of the 6x9 grid and were dropped from the table
+2026-11-25 17:32:17,737 MatchingPostProcessor WARNING  1 of 333 pdf cells matched neither a row nor a column band of the 48x3 grid and were dropped from the table
+2026-11-25 17:32:22 |   [docling 40/84] fb_AMD_2015_10K: 215p 2144 el 52.6s
+2026-11-25 17:33:40 |   [docling 41/84] fb_AMERICANWATERWORKS_2020_10K: 152p 1419 el 78.2s
+2026-11-25 17:34:11,338 MatchingPostProcessor WARNING  2 of 447 pdf cells matched neither a row nor a column band of the 44x4 grid and were dropped from the table
+2026-11-25 17:34:51 |   [docling 42/84] fb_AMERICANWATERWORKS_2021_10K: 181p 1573 el 71.6s
+2026-11-25 17:35:37,326 MatchingPostProcessor WARNING  2 of 427 pdf cells matched neither a row nor a column band of the 45x4 grid and were dropped from the table
+2026-11-25 17:36:39 |   [docling 43/84] fb_AMERICANWATERWORKS_2022_10K: 306p 2611 el 107.3s
+2026-11-25 17:37:42 |   [docling 44/84] fb_BESTBUY_2017_10K: 109p 1153 el 63.3s
+2026-11-25 17:38:37 |   [docling 45/84] fb_BESTBUY_2019_10K: 107p 1178 el 54.3s
+2026-11-25 17:39:31 |   [docling 46/84] fb_BLOCK_2016_10K: 121p 1091 el 54.3s
+2026-11-25 17:39:51,635 MatchingPostProcessor WARNING  1 of 30 pdf cells matched neither a row nor a column band of the 7x13 grid and were dropped from the table
+2026-11-25 17:40:42 |   [docling 47/84] fb_BOEING_2018_10K: 136p 1129 el 71.2s
+2026-11-25 17:41:50,377 MatchingPostProcessor WARNING  1 of 58 pdf cells matched neither a row nor a column band of the 8x5 grid and were dropped from the table
+2026-11-25 17:42:08,427 MatchingPostProcessor WARNING  1 of 39 pdf cells matched neither a row nor a column band of the 8x2 grid and were dropped from the table
+2026-11-25 17:42:08,950 MatchingPostProcessor WARNING  1 of 148 pdf cells matched neither a row nor a column band of the 16x2 grid and were dropped from the table
+2026-11-25 17:42:17 |   [docling 48/84] fb_COCACOLA_2017_10K: 197p 1973 el 94.9s
+2026-11-25 17:43:52 |   [docling 49/84] fb_COCACOLA_2021_10K: 183p 1811 el 94.5s
+2026-11-25 17:45:30 |   [docling 50/84] fb_COCACOLA_2022_10K: 183p 1684 el 98.4s
+2026-11-25 17:45:57,547 MatchingPostProcessor WARNING  1 of 583 pdf cells matched neither a row nor a column band of the 15x3 grid and were dropped from the table
+2026-11-25 17:46:23,056 MatchingPostProcessor WARNING  6 of 111 pdf cells matched neither a row nor a column band of the 9x7 grid and were dropped from the table
+2026-11-25 17:46:30,440 MatchingPostProcessor WARNING  1 of 254 pdf cells matched neither a row nor a column band of the 23x10 grid and were dropped from the table
+2026-11-25 17:46:55 |   [docling 51/84] fb_CORNING_2020_10K: 138p 1482 el 85.3s
+2026-11-25 17:47:19,350 MatchingPostProcessor WARNING  2 of 23 pdf cells matched neither a row nor a column band of the 4x2 grid and were dropped from the table
+2026-11-25 17:48:00,778 MatchingPostProcessor WARNING  2 of 223 pdf cells matched neither a row nor a column band of the 13x10 grid and were dropped from the table
+2026-11-25 17:48:17 |   [docling 52/84] fb_CORNING_2021_10K: 125p 1403 el 81.2s
+2026-11-25 17:48:45 |   [docling 53/84] fb_COSTCO_2021_10K: 76p 698 el 28.3s
+2026-11-25 17:49:15,282 MatchingPostProcessor WARNING  1 of 22 pdf cells matched neither a row nor a column band of the 3x2 grid and were dropped from the table
+2026-11-25 17:49:23,025 MatchingPostProcessor WARNING  2 of 119 pdf cells matched neither a row nor a column band of the 9x2 grid and were dropped from the table
+2026-11-25 17:50:26 |   [docling 54/84] fb_CVSHEALTH_2018_10K: 392p 4121 el 100.8s
+2026-11-25 17:50:28 |   [docling 55/84] fb_FOOTLOCKER_2022_8K_dated-2022-05-20: 4p 51 el 2.0s
+2026-11-25 17:50:30 |   [docling 56/84] fb_FOOTLOCKER_2022_8K_dated_2022-08-19: 31p 196 el 2.1s
+2026-11-25 17:51:07,401 MatchingPostProcessor WARNING  2 of 41 pdf cells matched neither a row nor a column band of the 5x3 grid and were dropped from the table
+2026-11-25 17:51:40,683 MatchingPostProcessor WARNING  1 of 20 pdf cells matched neither a row nor a column band of the 3x2 grid and were dropped from the table
+2026-11-25 17:51:44,134 MatchingPostProcessor WARNING  3 of 277 pdf cells matched neither a row nor a column band of the 76x3 grid and were dropped from the table
+2026-11-25 17:51:51 |   [docling 57/84] fb_GENERALMILLS_2019_10K: 140p 1595 el 80.5s
+2026-11-25 17:52:09,682 MatchingPostProcessor WARNING  2 of 52 pdf cells matched neither a row nor a column band of the 8x9 grid and were dropped from the table
+2026-11-25 17:52:15,117 MatchingPostProcessor WARNING  1 of 153 pdf cells matched neither a row nor a column band of the 19x5 grid and were dropped from the table
+2026-11-25 17:52:34,787 MatchingPostProcessor WARNING  1 of 164 pdf cells matched neither a row nor a column band of the 10x14 grid and were dropped from the table
+2026-11-25 17:53:03,917 MatchingPostProcessor WARNING  2 of 146 pdf cells matched neither a row nor a column band of the 368x2 grid and were dropped from the table
+Discarding the 4x1 structure predicted for table 5 on page 118 because the predicted structure hit the 1024-step decode limit; its text is kept as a single cell.
+2026-11-25 17:53:09 |   [docling 58/84] fb_GENERALMILLS_2022_10K: 127p 1391 el 78.2s
+2026-11-25 17:53:15,259 MatchingPostProcessor WARNING  1 of 349 pdf cells matched neither a row nor a column band of the 12x3 grid and were dropped from the table
+2026-11-25 17:53:45 |   [docling 59/84] fb_JOHNSON_JOHNSON_2023Q2_EARNINGS: 24p 663 el 36.5s
+2026-11-25 17:54:57,206 MatchingPostProcessor WARNING  1 of 75 pdf cells matched neither a row nor a column band of the 5x10 grid and were dropped from the table
+2026-11-25 17:56:25,646 MatchingPostProcessor WARNING  1 of 88 pdf cells matched neither a row nor a column band of the 7x8 grid and were dropped from the table
+2026-11-25 17:56:27,060 MatchingPostProcessor WARNING  1 of 90 pdf cells matched neither a row nor a column band of the 7x13 grid and were dropped from the table
+2026-11-25 17:58:01 |   [docling 60/84] fb_JPMORGAN_2022Q2_10Q: 197p 2491 el 255.4s
+2026-11-25 17:58:49,789 MatchingPostProcessor WARNING  2 of 107 pdf cells matched neither a row nor a column band of the 4x7 grid and were dropped from the table
+2026-11-25 17:59:18,926 MatchingPostProcessor WARNING  1 of 73 pdf cells matched neither a row nor a column band of the 5x10 grid and were dropped from the table
+2026-11-25 17:59:46,602 MatchingPostProcessor WARNING  48 of 307 pdf cells matched neither a row nor a column band of the 3x3 grid and were dropped from the table
+2026-11-25 18:02:58 |   [docling 61/84] fb_JPMORGAN_2022_10K: 382p 5316 el 296.9s
+2026-11-25 18:03:09,973 MatchingPostProcessor WARNING  3 of 138 pdf cells matched neither a row nor a column band of the 5x2 grid and were dropped from the table
+2026-11-25 18:03:25,221 MatchingPostProcessor WARNING  2 of 573 pdf cells matched neither a row nor a column band of the 52x9 grid and were dropped from the table
+2026-11-25 18:04:23,741 MatchingPostProcessor WARNING  1 of 73 pdf cells matched neither a row nor a column band of the 5x10 grid and were dropped from the table
+2026-11-25 18:07:43 |   [docling 62/84] fb_JPMORGAN_2023Q2_10Q: 217p 2904 el 285.1s
+2026-11-25 18:09:05,491 MatchingPostProcessor WARNING  12 of 164 pdf cells matched neither a row nor a column band of the 31x3 grid and were dropped from the table
+2026-11-25 18:09:24 |   [docling 63/84] fb_KRAFTHEINZ_2019_10K: 152p 1343 el 101.0s
+2026-11-25 18:10:20 |   [docling 64/84] fb_LOCKHEEDMARTIN_2020_10K: 132p 1138 el 55.6s
+2026-11-25 18:11:19 |   [docling 65/84] fb_LOCKHEEDMARTIN_2021_10K: 136p 1136 el 59.2s
+2026-11-25 18:12:02,845 MatchingPostProcessor WARNING  2 of 607 pdf cells matched neither a row nor a column band of the 22x4 grid and were dropped from the table
+2026-11-25 18:12:09 |   [docling 66/84] fb_LOCKHEEDMARTIN_2022_10K: 130p 1227 el 49.6s
+2026-11-25 18:13:47 |   [docling 67/84] fb_MGMRESORTS_2018_10K: 188p 1597 el 98.2s
+2026-11-25 18:14:58 |   [docling 68/84] fb_MGMRESORTS_2020_10K: 150p 1398 el 70.9s
+2026-11-25 18:16:19 |   [docling 69/84] fb_MGMRESORTS_2022_10K: 220p 2170 el 80.6s
+2026-11-25 18:16:34,305 MatchingPostProcessor WARNING  2 of 231 pdf cells matched neither a row nor a column band of the 42x3 grid and were dropped from the table
+2026-11-25 18:16:58 |   [docling 70/84] fb_MGMRESORTS_2023Q2_10Q: 62p 596 el 38.9s
+2026-11-25 18:17:47 |   [docling 71/84] fb_MICROSOFT_2016_10K: 121p 1361 el 49.5s
+2026-11-25 18:18:36 |   [docling 72/84] fb_MICROSOFT_2023_10K: 116p 1201 el 48.5s
+2026-11-25 18:19:14 |   [docling 73/84] fb_NETFLIX_2015_10K: 72p 702 el 38.6s
+2026-11-25 18:19:48 |   [docling 74/84] fb_NETFLIX_2017_10K: 73p 704 el 34.1s
+2026-11-25 18:20:28,313 MatchingPostProcessor WARNING  1 of 59 pdf cells matched neither a row nor a column band of the 10x8 grid and were dropped from the table
+2026-11-25 18:20:41 |   [docling 75/84] fb_NIKE_2018_10K: 97p 1136 el 52.9s
+2026-11-25 18:20:50,331 MatchingPostProcessor WARNING  8 of 267 pdf cells matched neither a row nor a column band of the 41x3 grid and were dropped from the table
+2026-11-25 18:21:19,311 MatchingPostProcessor WARNING  1 of 59 pdf cells matched neither a row nor a column band of the 9x13 grid and were dropped from the table
+2026-11-25 18:21:21,632 MatchingPostProcessor WARNING  1 of 37 pdf cells matched neither a row nor a column band of the 6x3 grid and were dropped from the table
+2026-11-25 18:21:21,877 MatchingPostProcessor WARNING  1 of 36 pdf cells matched neither a row nor a column band of the 6x4 grid and were dropped from the table
+2026-11-25 18:21:36 |   [docling 76/84] fb_NIKE_2019_10K: 104p 963 el 55.0s
+2026-11-25 18:21:43,365 MatchingPostProcessor WARNING  3 of 269 pdf cells matched neither a row nor a column band of the 40x3 grid and were dropped from the table
+2026-11-25 18:22:24,065 MatchingPostProcessor WARNING  2 of 30 pdf cells matched neither a row nor a column band of the 5x2 grid and were dropped from the table
+2026-11-25 18:22:33 |   [docling 77/84] fb_NIKE_2021_10K: 109p 1047 el 56.1s
+2026-11-25 18:23:26 |   [docling 78/84] fb_NIKE_2023_10K: 106p 1043 el 53.6s
+2026-11-25 18:23:49,426 MatchingPostProcessor WARNING  2 of 69 pdf cells matched neither a row nor a column band of the 7x7 grid and were dropped from the table
+2026-11-25 18:24:16,857 MatchingPostProcessor WARNING  2 of 417 pdf cells matched neither a row nor a column band of the 25x5 grid and were dropped from the table
+2026-11-25 18:24:24 |   [docling 79/84] fb_PAYPAL_2022_10K: 134p 1278 el 57.9s
+2026-11-25 18:26:23 |   [docling 80/84] fb_PEPSICO_2021_10K: 549p 2224 el 118.9s
+2026-11-25 18:26:26 |   [docling 81/84] fb_PEPSICO_2023_8K_dated-2023-05-05: 5p 49 el 2.7s
+2026-11-25 18:27:38,680 MatchingPostProcessor WARNING  2 of 146 pdf cells matched neither a row nor a column band of the 31x3 grid and were dropped from the table
+2026-11-25 18:27:59 |   [docling 82/84] fb_WALMART_2018_10K: 304p 2734 el 93.4s
+2026-11-25 18:29:08 |   [docling 83/84] fb_WALMART_2019_10K: 155p 1113 el 68.1s
+2026-11-25 18:30:08 |   [docling 84/84] fb_WALMART_2020_10K: 170p 1701 el 60.6s
+=== s1b_docling end rc=0 2026-11-25 18:30:11
+=== s3a_parse_eval start 2026-11-25 18:30:11
+2026-11-25 18:30:14 | parse_docs: 424 rows
+2026-11-25 18:30:14 | evidence page convention votes {1: 189} -> page = page_raw + 1
+2026-11-25 18:30:19 | parse_quality: 567 evidence x parser rows
+=== s3a_parse_eval end rc=0 2026-11-25 18:30:20
+=== s2_index start 2026-11-25 18:30:20
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5660.43it/s]
+2026-11-25 18:31:08 | plain_w250: 170 docs, 39878 chunks, embedding ...
+2026-11-25 18:37:09 | plain_w250: embed 353s (113 chunks/s), bm25 3.5s, peak VRAM 2.6 GB
+2026-11-25 18:37:10 | rv_w250: 170 docs, 41209 chunks, embedding ...
+2026-11-25 18:43:03 | rv_w250: embed 344s (120 chunks/s), bm25 4.0s, peak VRAM 2.6 GB
+2026-11-25 18:43:05 | rv_el: 170 docs, 59104 chunks, embedding ...
+2026-11-25 18:49:01 | rv_el: embed 348s (170 chunks/s), bm25 3.9s, peak VRAM 2.6 GB
+2026-11-25 18:49:03 | rv_w100: 170 docs, 96465 chunks, embedding ...
+2026-11-25 18:54:57 | rv_w100: embed 344s (280 chunks/s), bm25 4.3s, peak VRAM 2.6 GB
+2026-11-25 18:54:58 | rv_w500: 170 docs, 23165 chunks, embedding ...
+2026-11-25 19:01:15 | rv_w500: embed 369s (63 chunks/s), bm25 3.7s, peak VRAM 2.6 GB
+2026-11-25 19:01:16 | dl_w250: 84 docs, 36754 chunks, embedding ...
+2026-11-25 19:05:57 | dl_w250: embed 274s (134 chunks/s), bm25 2.8s, peak VRAM 2.6 GB
+2026-11-25 19:05:58 | dl_el: 84 docs, 48086 chunks, embedding ...
+2026-11-25 19:10:28 | dl_el: embed 263s (183 chunks/s), bm25 2.6s, peak VRAM 2.6 GB
+=== s2_index end rc=0 2026-11-25 19:10:30
+=== s3_retrieve start 2026-11-25 19:10:30
+2026-11-25 19:10:33 | 150 questions, 170 docs (84 FinanceBench), docling covers 84; questions in cmp: 150
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 6086.98it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 4882.63it/s]
+2026-11-25 19:13:33 |   dl_el cmp s0: 150 q, reranked pairs so far 10986
+2026-11-25 19:13:33 | dl_el: 900 metric rows in 2.3 min
+2026-11-25 19:15:20 |   dl_w250 cmp s0: 150 q, reranked pairs so far 7500
+2026-11-25 19:15:20 | dl_w250: 600 metric rows in 1.8 min
+2026-11-25 19:17:06 |   plain_w250 n1 s0: 150 q, reranked pairs so far 7141
+2026-11-25 19:17:23 |   plain_w250 n4 s0: 150 q, reranked pairs so far 8753
+2026-11-25 19:17:38 |   plain_w250 n4 s1: 150 q, reranked pairs so far 10199
+2026-11-25 19:17:53 |   plain_w250 n4 s2: 150 q, reranked pairs so far 11669
+2026-11-25 19:18:24 |   plain_w250 n16 s0: 150 q, reranked pairs so far 14470
+2026-11-25 19:18:50 |   plain_w250 n16 s1: 150 q, reranked pairs so far 16943
+2026-11-25 19:19:13 |   plain_w250 n16 s2: 150 q, reranked pairs so far 19346
+2026-11-25 19:19:41 |   plain_w250 n64 s0: 150 q, reranked pairs so far 22519
+2026-11-25 19:20:03 |   plain_w250 n64 s1: 150 q, reranked pairs so far 24671
+2026-11-25 19:20:20 |   plain_w250 n64 s2: 150 q, reranked pairs so far 26139
+2026-11-25 19:20:32 |   plain_w250 fb_all s0: 150 q, reranked pairs so far 27163
+2026-11-25 19:20:33 |   plain_w250 all s0: 150 q, reranked pairs so far 27203
+2026-11-25 19:20:35 |   plain_w250 cmp s0: 150 q, reranked pairs so far 27205
+2026-11-25 19:20:35 | plain_w250: 7800 metric rows in 5.2 min
+2026-11-25 19:22:26 |   rv_el n1 s0: 150 q, reranked pairs so far 10663
+2026-11-25 19:23:00 |   rv_el n4 s0: 150 q, reranked pairs so far 14664
+2026-11-25 19:23:29 |   rv_el n4 s1: 150 q, reranked pairs so far 18409
+2026-11-25 19:23:58 |   rv_el n4 s2: 150 q, reranked pairs so far 22272
+2026-11-25 19:24:46 |   rv_el n16 s0: 150 q, reranked pairs so far 28162
+2026-11-25 19:25:33 |   rv_el n16 s1: 150 q, reranked pairs so far 33504
+2026-11-25 19:26:11 |   rv_el n16 s2: 150 q, reranked pairs so far 38637
+2026-11-25 19:26:55 |   rv_el n64 s0: 150 q, reranked pairs so far 44443
+2026-11-25 19:27:28 |   rv_el n64 s1: 150 q, reranked pairs so far 48531
+2026-11-25 19:27:53 |   rv_el n64 s2: 150 q, reranked pairs so far 51418
+2026-11-25 19:28:10 |   rv_el fb_all s0: 150 q, reranked pairs so far 53258
+2026-11-25 19:28:13 |   rv_el all s0: 150 q, reranked pairs so far 53428
+2026-11-25 19:28:16 |   rv_el cmp s0: 150 q, reranked pairs so far 53431
+2026-11-25 19:28:16 | rv_el: 11700 metric rows in 7.7 min
+2026-11-25 19:28:41 |   rv_w100 n1 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:28:42 |   rv_w100 n4 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:28:43 |   rv_w100 n4 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:28:43 |   rv_w100 n4 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:28:44 |   rv_w100 n16 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:28:45 |   rv_w100 n16 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:28:45 |   rv_w100 n16 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:28:46 |   rv_w100 n64 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:28:47 |   rv_w100 n64 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:28:48 |   rv_w100 n64 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:29:31 |   rv_w100 fb_all s0: 150 q, reranked pairs so far 7500
+2026-11-25 19:29:35 |   rv_w100 all s0: 150 q, reranked pairs so far 7788
+2026-11-25 19:29:37 |   rv_w100 cmp s0: 150 q, reranked pairs so far 7806
+2026-11-25 19:29:38 | rv_w100: 8250 metric rows in 1.4 min
+2026-11-25 19:30:59 |   rv_w250 n1 s0: 150 q, reranked pairs so far 7166
+2026-11-25 19:31:16 |   rv_w250 n4 s0: 150 q, reranked pairs so far 8813
+2026-11-25 19:31:31 |   rv_w250 n4 s1: 150 q, reranked pairs so far 10278
+2026-11-25 19:31:46 |   rv_w250 n4 s2: 150 q, reranked pairs so far 11761
+2026-11-25 19:32:12 |   rv_w250 n16 s0: 150 q, reranked pairs so far 14551
+2026-11-25 19:32:34 |   rv_w250 n16 s1: 150 q, reranked pairs so far 17027
+2026-11-25 19:32:54 |   rv_w250 n16 s2: 150 q, reranked pairs so far 19420
+2026-11-25 19:33:23 |   rv_w250 n64 s0: 150 q, reranked pairs so far 22557
+2026-11-25 19:33:45 |   rv_w250 n64 s1: 150 q, reranked pairs so far 24701
+2026-11-25 19:33:59 |   rv_w250 n64 s2: 150 q, reranked pairs so far 26167
+2026-11-25 19:34:10 |   rv_w250 fb_all s0: 150 q, reranked pairs so far 27197
+2026-11-25 19:34:12 |   rv_w250 all s0: 150 q, reranked pairs so far 27238
+2026-11-25 19:34:13 |   rv_w250 cmp s0: 150 q, reranked pairs so far 27240
+2026-11-25 19:34:13 | rv_w250: 7800 metric rows in 4.6 min
+2026-11-25 19:34:36 |   rv_w500 n1 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:34:37 |   rv_w500 n4 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:34:38 |   rv_w500 n4 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:34:39 |   rv_w500 n4 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:34:39 |   rv_w500 n16 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:34:40 |   rv_w500 n16 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:34:41 |   rv_w500 n16 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:34:42 |   rv_w500 n64 s0: 150 q, reranked pairs so far 0
+2026-11-25 19:34:43 |   rv_w500 n64 s1: 150 q, reranked pairs so far 0
+2026-11-25 19:34:43 |   rv_w500 n64 s2: 150 q, reranked pairs so far 0
+2026-11-25 19:35:54 |   rv_w500 fb_all s0: 150 q, reranked pairs so far 7500
+2026-11-25 19:36:00 |   rv_w500 all s0: 150 q, reranked pairs so far 7859
+2026-11-25 19:36:01 |   rv_w500 cmp s0: 150 q, reranked pairs so far 7870
+2026-11-25 19:36:02 | rv_w500: 6300 metric rows in 1.8 min
+=== s3_retrieve end rc=0 2026-11-25 19:36:04
+=== s4_systems start 2026-11-25 19:36:04
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5997.30it/s]
+2026-11-25 19:36:15 | dense 10000: p50 2.49 ms, batch32 5282 q/s
+2026-11-25 19:36:16 | dense 30000: p50 2.69 ms, batch32 5905 q/s
+2026-11-25 19:36:17 | dense 100000: p50 2.86 ms, batch32 6334 q/s
+2026-11-25 19:36:23 | dense 300000: p50 3.31 ms, batch32 7134 q/s
+2026-11-25 19:36:41 | dense 1000000: p50 7.24 ms, batch32 2655 q/s
+2026-11-25 19:37:30 | dense 2000000: p50 12.01 ms, batch32 1565 q/s
+2026-11-25 19:40:35 | dense 4000000: does not fit on the slice
+2026-11-25 19:40:36 | hnsw 10000: build 0s, ef128 recall 0.993
+2026-11-25 19:40:43 | hnsw 100000: build 4s, ef128 recall 0.991
+2026-11-25 19:41:06 | hnsw 300000: build 16s, ef128 recall 0.985
+2026-11-25 19:41:10 | bm25 10000: p50 0.2 ms, 8 MiB
+2026-11-25 19:41:10 | bm25 100000: p50 1.2 ms, 75 MiB
+2026-11-25 19:41:11 | bm25 300000: p50 2.9 ms, 223 MiB
+2026-11-25 19:41:13 | bm25 1000000: p50 10.6 ms, 742 MiB
+=== s4_systems end rc=0 2026-11-25 19:41:14
+=== s5_generate start 2026-11-25 19:41:14
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  80%|████████  | 8/10 [00:00<00:00, 12.37it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:19<00:02,  2.22s/it]Fetching 10 files: 100%|██████████| 10/10 [00:20<00:00,  2.09s/it]Fetching 10 files: 100%|██████████| 10/10 [00:20<00:00,  2.09s/it]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 7854.55it/s]
+2026-11-25 19:42:37 |   Qwen3-0.6B closed: 57s, peak 2.2 GB
+2026-11-25 19:42:39 |     OOM, batch -> 16
+2026-11-25 19:42:43 |     OOM, batch -> 8
+2026-11-25 19:45:24 |   Qwen3-0.6B oracle: 167s, peak 7.3 GB
+2026-11-25 19:45:25 |     OOM, batch -> 16
+2026-11-25 19:45:26 |     OOM, batch -> 8
+2026-11-25 19:45:27 |     OOM, batch -> 4
+2026-11-25 19:56:14 |   Qwen3-0.6B rag5: 649s, peak 7.1 GB
+2026-11-25 19:56:14 |   deleted cached weights /Data3/<user>/rag/hf/hub/models--Qwen--Qwen3-0.6B
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:00<00:00, 13.04it/s]Fetching 12 files:  83%|████████▎ | 10/12 [00:12<00:02,  1.29s/it]Fetching 12 files:  92%|█████████▏| 11/12 [00:42<00:03,  3.86s/it]Fetching 12 files: 100%|██████████| 12/12 [00:49<00:00,  4.11s/it]Fetching 12 files: 100%|██████████| 12/12 [00:49<00:00,  4.11s/it]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 6238.36it/s]
+2026-11-25 19:58:25 |   Qwen3-1.7B closed: 79s, peak 4.5 GB
+2026-11-25 19:58:25 |     OOM, batch -> 16
+2026-11-25 19:58:27 |     OOM, batch -> 8
+2026-11-25 19:58:30 |     OOM, batch -> 4
+2026-11-25 20:12:40 |   Qwen3-1.7B oracle: 855s, peak 7.2 GB
+2026-11-25 20:12:41 |     OOM, batch -> 16
+2026-11-25 20:12:41 |     OOM, batch -> 8
+2026-11-25 20:12:42 |     OOM, batch -> 4
+2026-11-25 20:12:46 |     OOM, batch -> 2
+2026-11-25 20:31:52 |   Qwen3-1.7B rag5: 1151s, peak 7.7 GB
+2026-11-25 20:31:53 |   deleted cached weights /Data3/<user>/rag/hf/hub/models--Qwen--Qwen3-1.7B
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 13.00it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:14<00:04,  1.43s/it]Fetching 13 files:  85%|████████▍ | 11/13 [00:22<00:04,  2.03s/it]Fetching 13 files:  92%|█████████▏| 12/13 [01:14<00:06,  6.22s/it]Fetching 13 files: 100%|██████████| 13/13 [01:16<00:00,  5.91s/it]Fetching 13 files: 100%|██████████| 13/13 [01:16<00:00,  5.91s/it]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 8030.70it/s]
+2026-11-25 20:33:14 |     OOM, batch -> 8
+2026-11-25 20:33:14 |     OOM, batch -> 4
+2026-11-25 20:33:15 |     OOM, batch -> 2
+2026-11-25 20:35:12 |     OOM, batch -> 1
+2026-11-25 20:40:43 |   Qwen3-4B-Instruct-2507 closed: 450s, peak 7.8 GB
+2026-11-25 20:40:43 |     OOM, batch -> 8
+2026-11-25 20:40:43 |     OOM, batch -> 4
+2026-11-25 20:40:43 |     OOM, batch -> 2
+2026-11-25 20:40:43 |     OOM, batch -> 1
+Traceback (most recent call last):
+  File "/Data3/<user>/rag/code/s5_generate.py", line 148, in <module>
+    main()
+  File "/Data3/<user>/rag/code/s5_generate.py", line 129, in main
+    answers, info = generate_all(model, tok, prompts, batch)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/Data3/<user>/rag/code/s5_generate.py", line 81, in generate_all
+    gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False, pad_token_id=tok.pad_token_id)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/generation/utils.py", line 2681, in generate
+    result = decoding_method(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/generation/utils.py", line 2881, in _sample
+    outputs = self._prefill(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/generation/utils.py", line 3961, in _prefill
+    return self(**model_inputs, return_dict=True)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 492, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 424, in forward
+    hidden_states = decoder_layer(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 318, in forward
+    hidden_states, _ = self.self_attn(
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 263, in forward
+    query_states = self.q_norm(self.q_proj(hidden_states).view(hidden_shape)).transpose(1, 2)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 62, in forward
+    variance = hidden_states.pow(2).mean(-1, keepdim=True)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 52.00 MiB. GPU 0 has a total capacity of 21.62 GiB of which 42.81 MiB is free. Process 3791331 has 13.00 GiB memory in use. Process 321443 has 8.93 GiB memory in use. Process 437114 has 13.00 GiB memory in use. Including non-PyTorch memory, this process has 8.55 GiB memory in use. Of the allocated memory 7.68 GiB is allocated by PyTorch, and 22.11 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== s5_generate end rc=1 2026-11-25 20:40:45
+=== setup start 2026-11-25 20:50:59
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+FinanceBench filings present: 84 / 84
+skip s1_parse (done)
+skip s1b_docling (done)
+skip s3a_parse_eval (done)
+skip s2_index (done)
+skip s3_retrieve (done)
+skip s4_systems (done)
+=== s5_generate start 2026-11-25 20:50:59
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1936.29it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 6515.79it/s]
+2026-11-25 21:12:31 |   Qwen3-4B-Instruct-2507 oracle: 1285s, peak 18.7 GB
+2026-11-25 21:12:37 |     OOM, batch -> 8
+Traceback (most recent call last):
+  File "/Data3/<user>/rag/code/s5_generate.py", line 155, in <module>
+    main()
+  File "/Data3/<user>/rag/code/s5_generate.py", line 136, in main
+    answers, info = generate_all(model, tok, prompts, batch)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/Data3/<user>/rag/code/s5_generate.py", line 81, in generate_all
+    gen = model.generate(**enc, max_new_tokens=MAX_NEW, do_sample=False, pad_token_id=tok.pad_token_id)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/generation/utils.py", line 2681, in generate
+    result = decoding_method(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/generation/utils.py", line 2895, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/generic.py", line 911, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 492, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/generic.py", line 1040, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/utils/output_capturing.py", line 262, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 424, in forward
+    hidden_states = decoder_layer(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/modeling_layers.py", line 110, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 318, in forward
+    hidden_states, _ = self.self_attn(
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Data3/<user>/envs/c1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 277, in forward
+    attn_output, attn_weights = attention_interface(
+  File "/Data3/<user>/envs/rag/lib/python3.10/site-packages/transformers/integrations/sdpa_attention.py", line 154, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+RuntimeError: Expected mha_graph.execute(handle, variant_pack, workspace_ptr.get()).is_good() to be true, but got false.  (Could this error message be improved?  If so, please report an enhancement request to PyTorch.)
+=== s5_generate end rc=1 2026-11-25 21:21:11
+=== setup start 2026-11-25 21:21:50
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 PCIe, 81559 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+NVIDIA H100 NVL, 95830 MiB
+FinanceBench filings present: 84 / 84
+skip s1_parse (done)
+skip s1b_docling (done)
+skip s3a_parse_eval (done)
+skip s2_index (done)
+skip s3_retrieve (done)
+skip s4_systems (done)
+=== s5_generate start 2026-11-25 21:21:50
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 2906.81it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5458.03it/s]
+2026-11-25 21:35:38 |   Qwen3-4B-Instruct-2507 rag5: 821s, peak 20.5 GB
+2026-11-25 21:37:29 |   Qwen3-4B-Instruct-2507 rag1: 110s, peak 10.2 GB
+2026-11-25 21:45:02 |   Qwen3-4B-Instruct-2507 rag3: 453s, peak 15.2 GB
+2026-11-25 21:45:06 |     OOM, batch -> 4
+2026-11-25 21:45:31 |     OOM, batch -> 2
+2026-11-25 22:00:04 |   Qwen3-4B-Instruct-2507 rag10: 901s, peak 21.0 GB
+2026-11-25 22:13:20 |   Qwen3-4B-Instruct-2507 rag5_n1: 796s, peak 20.4 GB
+2026-11-25 22:27:12 |   Qwen3-4B-Instruct-2507 rag5_n16: 831s, peak 20.4 GB
+2026-11-25 22:38:41 |   Qwen3-4B-Instruct-2507 rag5_dense: 688s, peak 17.7 GB
+2026-11-25 22:38:50 |     OOM, batch -> 4
+2026-11-25 22:48:25 |   Qwen3-4B-Instruct-2507 rag5_el: 583s, peak 21.0 GB
+2026-11-25 22:48:27 |   deleted cached weights /Data3/<user>/rag/hf/hub/models--Qwen--Qwen3-4B-Instruct-2507
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 12.74it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:15<00:04,  1.58s/it]Fetching 13 files:  85%|████████▍ | 11/13 [01:15<00:13,  6.87s/it]Fetching 13 files:  92%|█████████▏| 12/13 [01:20<00:06,  6.69s/it]Fetching 13 files: 100%|██████████| 13/13 [01:21<00:00,  6.25s/it]Fetching 13 files: 100%|██████████| 13/13 [01:21<00:00,  6.25s/it]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 6190.14it/s]
+2026-11-25 22:50:23 |   Qwen3-4B closed: 32s, peak 8.0 GB
+2026-11-25 22:57:10 |   Qwen3-4B oracle: 407s, peak 13.1 GB
+2026-11-25 23:06:22 |   Qwen3-4B rag5: 552s, peak 20.5 GB
+2026-11-25 23:06:24 |   deleted cached weights /Data3/<user>/rag/hf/hub/models--Qwen--Qwen3-4B
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:  53%|█████▎    | 8/15 [00:00<00:00, 12.19it/s]Fetching 15 files:  67%|██████▋   | 10/15 [00:18<00:09,  1.86s/it]Fetching 15 files:  73%|███████▎  | 11/15 [01:42<00:37,  9.30s/it]Fetching 15 files:  80%|████████  | 12/15 [02:42<00:40, 13.55s/it]Fetching 15 files:  87%|████████▋ | 13/15 [02:47<00:25, 12.88s/it]Fetching 15 files:  93%|█████████▎| 14/15 [02:48<00:12, 12.02s/it]Fetching 15 files: 100%|██████████| 15/15 [02:48<00:00, 11.25s/it]Fetching 15 files: 100%|██████████| 15/15 [02:48<00:00, 11.25s/it]
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 7847.28it/s]
+2026-11-25 23:10:36 |   Qwen3-8B closed: 78s, peak 15.5 GB
+2026-11-25 23:16:53 |   Qwen3-8B oracle: 377s, peak 18.4 GB
+2026-11-25 23:17:00 |     OOM, batch -> 2
+2026-11-25 23:25:41 |   Qwen3-8B rag5: 527s, peak 21.2 GB
+2026-11-25 23:25:44 |   deleted cached weights /Data3/<user>/rag/hf/hub/models--Qwen--Qwen3-8B
+=== s5_generate end rc=0 2026-11-25 23:25:45
+805M	/Data3/<user>/rag/out
+6.9G	/Data3/<user>/rag/hf
+=== all stages done 2026-11-25 23:25:45

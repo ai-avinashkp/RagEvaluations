@@ -1,0 +1,50 @@
+e74cbd0adb	wrong	44.00 vs gold 63.86
+12d652e885	refused	declines
+7327d6d190	refused	declines
+10709916ac	refused	declines
+c28aecdebf	refused	declines
+7578bad06f	wrong	25% vs gold 0.8
+7b6384a0c1	wrong	says improving; gold says metric not useful
+323ad92540	refused	declines
+6093ff14bb	refused	declines
+c24f78cdd7	refused	declines
+0713dfbef1	correct	three notes on NYSE match
+efdc509f16	wrong	1.35 healthy vs gold 0.96 not healthy
+b200488991	refused	declines
+89ad9239ea	wrong	-0.6 pp vs gold +3 pp
+93ab842ebb	wrong	says improving; gold declined
+cb437bd3cf	refused	declines
+25b11aca28	correct	stable dividends
+7d790c2a7d	refused	declines
+8711750083	refused	declines
+66c790d19e	correct	packaging
+5d19135198	refused	declines
+2aacbf1746	refused	declines
+3076c7c533	partial	gives FY2022 rate 21.6 only, no change from 24.6
+cc166fd81a	refused	declines
+445a945d7a	refused	declines
+89cc14c57a	correct	yes, 737 MAX matters
+6da6ed65fc	partial	names both acquisitions but wrong years, adds GreatCall
+54d7eb3ce0	wrong	says margin rose on cost management; gold Xilinx amortization
+57299fa1b5	refused	declines
+8eb72ac618	wrong	35.0% headline then I don't know: conflicting
+00b7724ef4	refused	declines
+d16475178a	wrong	international outperformed; gold US +3.0% vs intl -0.6%
+34eb9dd43d	wrong	"10" gives no answer
+bcf2343987	refused	declines
+b819813025	correct	yes, commercial airplanes >20%
+fe3bfc69c9	partial	magnitudes 0.62 / 14.7 right, signs flipped
+0f7471346f	correct	rejected
+8a7a367cdf	correct	yes, $0.01
+301bbdcea8	refused	declines
+f7d63d05e5	correct	drivers match gold
+e91b22c8b5	wrong	"2" gives no answer
+6dac9c02d7	wrong	"2" and seasonality, not cyclicality
+4741f2c6b2	refused	declines
+75841c115c	correct	yes, 737 MAX litigation
+b3bc7ddf33	refused	declines
+cb024d742f	refused	declines
+72ed89b3e8	wrong	1.47 vs gold 0.66
+ba346af3f5	refused	declines
+fb33a68e8b	refused	declines
+700aff79fb	correct	gross margin not relevant for a bank

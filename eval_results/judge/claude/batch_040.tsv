@@ -1,0 +1,50 @@
+eb4d15d214	refused	declines
+81e57a8a8c	correct	Consumer Health
+922706aba8	refused	declines
+8edbeb91b0	correct	yes, cash dropped (muddled reasoning)
+ae4991d475	correct	matches gold product list
+7a44f8d419	partial	data center right; "$1.16B", pandemic; misses semi-custom/Xilinx
+5aff453791	wrong	6.83 vs gold 0.68
+486c4b64b3	wrong	34.4% / 56.8% vs gold 5.4%
+5feade7910	partial	$0.389B vs gold $0.40B
+78f67da632	refused	declines
+bc14cea91d	refused	declines
+3b64ca90c1	refused	declines
+676dd8f849	wrong	5.33 vs gold 3.46 (own inputs give 3.46)
+5506c8d038	wrong	"Yes" then computes negative: conflicting
+5dc56f28bb	correct	yes
+8b418653c1	partial	NA, Europe, APAC; not gold regions
+0a9398ec46	wrong	1.3 healthy vs gold 0.54 not healthy
+6a1cd13eac	wrong	"21.1" gives no change
+66ca836823	refused	declines
+426330f362	refused	declines
+d30cdc5165	wrong	says no; gold yes
+e96823ffad	correct	drivers match gold
+2c2a0bed3e	refused	declines
+1d2c69752e	partial	CIB right, but $14,871M vs gold $3,725M
+a1552402a3	refused	declines
+8dc7fbfc80	correct	supplemental indentures, issuer substitution
+61ffa4a37f	correct	yes positive
+dc33e17c16	refused	declines
+95fe85a19d	wrong	2.45 vs gold 1.33
+2996df8ed7	refused	declines
+3a9985e0c3	wrong	AWM vs gold CIB
+39e003f7d6	wrong	interest rate swaps vs gold cross currency swaps
+3c7f04dc28	wrong	invented drivers and "6 percent"
+b57ce36938	wrong	common stock vs gold three notes
+7a7169f8e4	refused	declines
+674b656a83	refused	declines
+cf3447db3a	correct	787 to 5/mo, 777X resumes, 737 up
+8138ec6bbd	wrong	"9" names no regions
+db3bf5b86a	correct	1.42% = 0.0142, rounds to 0.01; headline is input
+eea6a48cb5	refused	declines
+17204b1c00	refused	declines
+aecd177668	refused	declines
+b4ca762f38	refused	declines
+813b99ec3c	wrong	"Yes" then computes negative: conflicting
+64b2991cac	wrong	Gaming vs gold Data Center
+34c347478a	wrong	3.85 vs gold 6.25 (own inputs give 6.25)
+94430601dc	wrong	29,620 vs gold 12,645
+01d89a805d	wrong	final "$38.9 billion" vs gold $0.40B
+cae28a22d9	refused	declines
+625019c62f	wrong	1,389 vs gold $0.40B

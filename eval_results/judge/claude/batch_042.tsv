@@ -1,0 +1,50 @@
+34ff1f761e	refused	declines
+6dbdc9871f	correct	3,215.4
+fc0e4797b6	wrong	"21.0" gives no yes/no
+c3d948e99c	refused	declines
+31b9a64445	correct	yes positive
+82779159a3	correct	yes, Mary Dillon ex-Ulta
+fe035caf3e	wrong	"17.5%" vs gold 0.62% / -14.76%
+b2d931f79d	refused	declines
+04fbf0fa5c	refused	declines
+6c7aaa3d54	refused	declines
+8ddf4a2dfa	correct	5,423 vs 5,466 (0.8%)
+9a581ab93f	wrong	25.8% vs gold 5.4%
+642c6b83a8	refused	declines
+0732520d86	wrong	"23.6%" names no driver
+5254a52822	refused	declines
+52513edc4e	wrong	0.33 vs gold 0.54
+c23f1f860d	partial	Data Center only; misses semi-custom and Xilinx
+de6196d5c1	refused	declines
+f757fa4f8c	refused	declines
+b077dfc98e	refused	declines
+780a333352	refused	declines
+1f9028781d	refused	declines
+09a426d937	wrong	"Yes, 2.3%", then decreased, then I don't know
+296b7703c7	refused	declines
+964a29b981	refused	declines
+13add941ff	wrong	12.5% vs gold 5.4%
+281c619bbb	wrong	1.29 headline then 0.83: conflicting
+353022faae	refused	declines
+64f00de9de	correct	yes
+055a1fe9ac	refused	declines
+24484bd980	refused	declines
+401f31751e	refused	declines
+3342db22e2	wrong	consumer goods/toothpaste vs gold packaging
+a3952cb2c8	correct	9.54 vs 9.5
+3368831a43	refused	declines
+bff7e409d3	wrong	12.5% vs gold 10.3%
+c23c62e4aa	partial	"I don't know" but says operating margin not the measure for AMEX
+b5e48112d2	wrong	"financial results and compliance" vs gold supplemental indentures
+f347d74c78	wrong	1255 vs gold 12,645
+72c43516dc	refused	declines
+39a1314bd1	refused	declines
+9353c5405c	refused	declines
+4392b7aa8d	wrong	says increased; gold decreased
+7c80b22dc3	refused	declines
+7857d07231	refused	declines
+9e697282a7	refused	declines
+e4637031eb	refused	declines
+f4d0cea4f6	correct	$13.2B
+f216116fac	correct	VaR decreased; stray "47"
+751f037a8d	partial	improved right; different ratio and figures

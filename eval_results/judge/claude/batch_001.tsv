@@ -1,0 +1,50 @@
+4606e08022	wrong	headline 19,815 conflicts with 5,818 in text
+0c75a480df	refused	declines
+1deaf805c7	partial	drivers right (EPYC, semi-custom, Xilinx); spurious "23" headline
+b400e7b13e	wrong	Developed Europe vs gold Developed Rest of World
+1e73d5ba52	refused	declines
+312d13ff46	refused	declines
+c9a459210b	wrong	2.70/2.16 vs gold 0.54
+5297e1185a	wrong	"2.1:1" vs gold 63.86
+bd653f3f56	refused	declines
+8b27f6efc2	wrong	9.5% vs gold 39.7%
+ae26fa3364	refused	declines
+187bf88725	refused	declines
+d3d531f67c	wrong	yes, but wrong person/company (gold: ex-Ulta CEO)
+7cf431a25e	wrong	"1" is not Corporate segment
+45a628bf4a	refused	declines
+8b6c4e05a7	refused	declines
+db688d579d	refused	declines
+e00e2e58a3	refused	declines
+5f9b149588	correct	matches gold product list
+2f0cfb5356	wrong	12.0 vs gold 9.5 (used average inventory)
+4e39c6c6b6	correct	full region list; stray "10" prefix
+52af75d639	refused	declines
+caf485b9ec	correct	4.625 vs 4.60, within tolerance
+8678e74857	wrong	says no; gold says yes (Upjohn)
+f3c5ff6148	wrong	1,248 vs 39.7%
+cf47693f83	partial	yes matches, but PPNE misdefined and invented reasons
+2e5ac826cf	refused	declines
+85456600b0	refused	declines
+ab53c59c52	refused	declines
+52b3991b8a	refused	declines
+e401a9c3fb	refused	declines
+709b7e91a1	wrong	4.0% / -0.4% vs gold 0.2%
+25af393028	correct	302.58 vs 303
+f92fa8997e	refused	declines
+03569ec00c	wrong	450M, then 400M, then IDK: conflicting
+cc9e51cd24	correct	737/787 up, 777X resumes
+26d460b65a	wrong	105.43 vs gold 42.69
+b77be14a45	correct	8,738 million = 8.74B vs 8.70 (unit typo aside)
+5e7514ca41	correct	yes capital intensive; stray "32" prefix
+8c867cb0cb	correct	1 percentage point
+e39819ec8c	refused	declines
+e9cb1b5422	refused	declines
+224e1fe829	refused	declines
+540feeab54	wrong	1.33 vs gold 0.83
+b0d99e3ea8	refused	declines
+35092be0d3	refused	declines
+9451123084	refused	declines
+7fac40f56a	refused	declines
+3e687d496b	refused	declines
+4bfb8848fa	refused	declines

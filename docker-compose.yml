@@ -1,0 +1,26 @@
+# Redis (cache + job queue) and Qdrant (vector store).
+# Postgres runs as the local Windows service; the backend runs natively in conda env envPyTorch (GPU).
+services:
+  redis:
+    image: redis:7.4.2-alpine
+    container_name: ragevals-redis
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "2gb", "--maxmemory-policy", "allkeys-lru"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.13.4
+    container_name: ragevals-qdrant
+    ports:
+      - "6333:6333"   # REST + dashboard at http://localhost:6333/dashboard
+      - "6334:6334"   # gRPC
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+volumes:
+  redis_data:
+  qdrant_data:

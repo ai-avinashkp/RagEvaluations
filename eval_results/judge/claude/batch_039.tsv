@@ -1,0 +1,50 @@
+2cf891c1a2	wrong	10.9% vs 8.7%; gold US +3.0% vs intl -0.6%
+de4b0c8947	partial	airlines right (names invented); misses US government
+e3ea1d2862	wrong	30.5% vs gold 5.4% (own figures give 5.43%)
+4e59b8c16c	correct	no material legal battles
+b359be9599	wrong	5.349 vs gold 8.70
+8609b430cf	refused	declines
+5d4e74dc92	correct	yes
+5fcdcae75b	correct	yes, 20.0 -> 20.1
+31c2c8e6ed	refused	declines
+dd58380a2d	correct	yes
+22c06cb0da	refused	declines
+95992c7975	refused	declines
+526e0c94e3	refused	declines (adds a wrong claim)
+9565be7af7	refused	declines
+df44359d8a	partial	mentions supplemental indentures but frames agenda as results/employment
+ed978c4ff5	refused	declines
+68ca856a0b	refused	declines
+fa1b39804e	refused	declines
+8cbd1b25d7	refused	declines
+8a9550c208	wrong	19,751 vs gold 32,780
+1d0b71b04d	correct	region list matches
+ab5038f319	correct	MGM China -44%
+b95e7b64bd	refused	declines
+1aa79e7c81	correct	operations $5,841M
+0d33b71773	partial	incentive comp right; FX instead of lower marketing
+95e090255c	refused	declines
+ef0573548b	refused	declines
+1e797a8d4a	wrong	52.3% vs gold 55.1%
+87b975e187	correct	1,577
+d9d81be9bd	correct	$411M
+715fb8d6d8	partial	drivers right, but headline "23.6%"
+4cb0ca7569	refused	declines
+fca3cf7070	refused	declines
+1e5bcc026a	refused	declines
+5b0f528753	refused	declines
+c742c7dedd	refused	declines
+f288c367b1	correct	no, 1.3% growth
+63a0b4a199	partial	yes matches, but reasoning doesn't support it
+107123d2dc	wrong	5.5% vs 3.4%; gold US +3.0% vs intl -0.6%
+6bb2930508	correct	yes, VaR decreased
+91ebda2c2d	wrong	157,783 vs gold 59,268
+0487c540f8	refused	declines
+f4ec79a8c2	refused	declines
+27d27f29ae	correct	yes, commercial aircraft >20%
+0af651f227	refused	declines
+8370e0a86e	wrong	"3.0" vs gold 30.8%
+b4221264bb	correct	47 new stores
+e8ce0366be	correct	Las Vegas Strip
+96c79c6ad5	wrong	"3 percentage points" then 1: conflicting
+81143229e8	partial	$0.389B vs gold $0.40B

@@ -1,0 +1,50 @@
+579a10c3b1	refused	declines
+02da1ffc7e	refused	declines
+ecfd62602f	wrong	1.569% vs gold 1.9%
+31b6f983c4	wrong	says not consistent; gold consistent
+aa7ea318da	refused	declines
+083fd00d93	refused	declines
+43af38b423	refused	declines
+9d26dccfb5	wrong	"9.0" gives no answer
+e2b7315173	partial	drivers right, but final answer "23.6%"
+4c461d8058	correct	yes (no percentage)
+39e01834a7	correct	Current Health and Yardbird in FY2022
+6e63db14be	correct	yes positive
+da896c12e3	correct	operating activities
+ca52626bd1	refused	declines
+987a17d240	correct	8.74B vs 8.70
+cb36c9f015	refused	declines
+2e2ad07b4c	wrong	1.0% vs gold 6.2%
+97031f700a	refused	declines
+a1162c8010	correct	yes cyclical
+564fc01134	correct	+$7M on ~$14.5B sales, consistent with flat
+d90b3b39a4	correct	0
+977dc9d765	refused	declines
+fa08f0d45e	wrong	1,267 vs gold 1,832
+2cfb24edcb	wrong	21,525 vs gold 16,525
+fe7fceeb06	correct	11,588
+6d32853773	correct	1,615.9
+0cf1f2c285	refused	declines
+72386d9e1b	refused	declines
+3a2aa532e4	refused	declines
+3c02c7bef3	wrong	says declined; own figures and gold show improvement
+4609660d2d	partial	strong start right; headline "8 percent organic revenue growth"
+993f7fe852	refused	declines
+ab7f4ca8c3	wrong	says increased (uses another company's data); gold decreased
+621fbf6201	refused	declines
+1b9ff98010	correct	CIB
+0eee17d241	wrong	3.56 vs gold 0.54
+e33d1513d5	refused	declines
+2f2d00c0c0	refused	declines
+01336c0e79	partial	yes matches, but reasoning is net income
+12a2ab95b0	correct	yes, Mary Dillon ex-Ulta
+15d671c819	wrong	"18.1%" names no driver
+249b6ce1ec	wrong	says margin rose; gold fell on one-off charges
+9165c14eae	correct	about $20B
+daaadaabdc	refused	declines
+46216c1767	correct	9,068
+9760be4a94	refused	declines
+b14c053d08	refused	declines
+780d4ad99c	wrong	1.33 vs gold 24.26
+8192fbcc57	wrong	-1.42 vs gold -0.02
+81c1c9c673	refused	declines

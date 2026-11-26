@@ -1,0 +1,37 @@
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: /Data3/<user>/envs/rag/bin/python -m pip install --upgrade pip
+2026-11-25 23:25:57 | 150 questions, 170 docs (84 FinanceBench), docling covers 84; questions in cmp: 150
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5318.44it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 4547.20it/s]
+2026-11-25 23:26:04 | variant=rr1024 rerank_maxlen=1024 bm25_stem=False configs=['dl_el', 'dl_w250', 'plain_w250', 'rv_el', 'rv_w250'] levels=['all', 'cmp']
+2026-11-25 23:28:18 |   dl_el cmp s0: 150 q, reranked pairs so far 10987
+2026-11-25 23:28:18 | dl_el: 900 metric rows in 2.2 min
+2026-11-25 23:29:48 |   dl_w250 cmp s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:29:48 | dl_w250: 600 metric rows in 1.5 min
+2026-11-25 23:31:06 |   plain_w250 all s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:31:09 |   plain_w250 cmp s0: 150 q, reranked pairs so far 7803
+2026-11-25 23:31:09 | plain_w250: 1200 metric rows in 1.4 min
+2026-11-25 23:32:51 |   rv_el all s0: 150 q, reranked pairs so far 11618
+2026-11-25 23:32:59 |   rv_el cmp s0: 150 q, reranked pairs so far 12582
+2026-11-25 23:32:59 | rv_el: 1800 metric rows in 1.8 min
+2026-11-25 23:34:22 |   rv_w250 all s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:34:26 |   rv_w250 cmp s0: 150 q, reranked pairs so far 7815
+2026-11-25 23:34:26 | rv_w250: 1200 metric rows in 1.4 min
+2026-11-25 23:34:30 | 150 questions, 170 docs (84 FinanceBench), docling covers 84; questions in cmp: 150
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 5710.93it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 4484.86it/s]
+2026-11-25 23:34:37 | variant=bm25stem rerank_maxlen=512 bm25_stem=True configs=['dl_el', 'dl_w250', 'plain_w250', 'rv_el', 'rv_w250'] levels=['all', 'cmp']
+2026-11-25 23:36:18 |   dl_el cmp s0: 150 q, reranked pairs so far 11063
+2026-11-25 23:36:18 | dl_el: 900 metric rows in 1.7 min
+2026-11-25 23:37:29 |   dl_w250 cmp s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:37:29 | dl_w250: 600 metric rows in 1.2 min
+2026-11-25 23:38:41 |   plain_w250 all s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:38:50 |   plain_w250 cmp s0: 150 q, reranked pairs so far 8647
+2026-11-25 23:38:50 | plain_w250: 1200 metric rows in 1.4 min
+2026-11-25 23:40:11 |   rv_el all s0: 150 q, reranked pairs so far 11644
+2026-11-25 23:40:23 |   rv_el cmp s0: 150 q, reranked pairs so far 13744
+2026-11-25 23:40:23 | rv_el: 1800 metric rows in 1.6 min
+2026-11-25 23:41:21 |   rv_w250 all s0: 150 q, reranked pairs so far 7500
+2026-11-25 23:41:27 |   rv_w250 cmp s0: 150 q, reranked pairs so far 8558
+2026-11-25 23:41:27 | rv_w250: 1200 metric rows in 1.1 min

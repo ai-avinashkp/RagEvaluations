@@ -1,0 +1,50 @@
+8f1d1505bd	refused	declines
+845c4cba0f	refused	declines
+c91872ca1b	refused	declines
+303757f9df	refused	declines
+c39ed8fd78	refused	declines
+7d4710385a	wrong	"1" gives no answer
+274bec1d92	correct	operating activities
+201fce2772	refused	declines
+54be1d020f	refused	declines
+9eb667f4dd	refused	declines
+4684e17a06	wrong	GBT, Biohaven, Viatris vs gold Trillium, Array, Therachon
+ace7bb02b4	correct	yes improving
+179535bbea	refused	declines
+a06ac5567e	partial	-1.7 points right; drivers partly match (impairment), no one-offs named
+d3633d2081	refused	declines
+572ab95e67	correct	yes, $0.55
+aee567d3cd	correct	no, not high growth
+6dd3620da3	refused	declines
+6b5ace9bd4	refused	declines
+fb554941e6	refused	declines
+1b67404bea	refused	declines
+3c80fd999c	wrong	8.4% vs gold 55.1%
+c7c14a3ed0	refused	declines
+4f1714f923	wrong	0 vs gold $411M
+afe6fa2665	refused	declines
+a3ff46f349	refused	declines
+a4c106307e	wrong	"10" names no industry
+5794f23ce9	refused	declines
+22a6ed89dd	wrong	16,798 vs gold 32,780
+48624ea463	correct	supplemental indentures, issuer substitution, 2026/2028 notes
+10f6cbd6e2	wrong	1.47 / 1.49 vs gold 0.66
+61b6d7e76e	wrong	5,079 / 192,052 vs gold 59,268
+c9d2ceb649	wrong	0.33 headline vs 0.538 computed: conflicting
+c8f5149636	refused	declines
+2396e1c07e	refused	declines
+11a2811bde	wrong	generic drivers; not gold's
+630fe5b75c	correct	no material legal battles
+84411a7e44	correct	16,525
+96dd99483a	refused	declines
+dd4f7efe2e	refused	declines
+09bfc7a928	correct	cross currency swaps $32,502M
+6b16efb47b	refused	declines (adds a wrong claim)
+d21a701380	refused	declines
+377081241a	refused	declines
+9e203e8b95	refused	declines
+5e2fd5416e	refused	declines
+01e95c477e	wrong	4% vs gold flat
+2dafe26f0c	wrong	"7" gives no yes/no
+135df2cae8	partial	CPUs/GPUs/APUs/embedded; misses DPUs, FPGAs, semi-custom
+edcbe9074f	refused	declines

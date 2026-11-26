@@ -1,0 +1,50 @@
+3507199af1	wrong	123.4% vs gold 65.4% (own inputs give 65.4)
+b4aa93a7fb	refused	declines
+3dc028aff2	refused	declines
+5146f501f6	wrong	"2" gives no yes/no
+d61a655798	refused	declines
+8d54598286	partial	US government right; misses commercial airlines
+4f080b875d	partial	correct inputs, but final value cut off
+fcb3b74842	refused	declines
+831f0b51ec	correct	yes positive
+00ce2102dd	correct	consistent margins
+65a3d955df	correct	operating activities (amount off)
+f51c1cb1cf	wrong	says improving; gold declined
+0e1c256bdc	refused	declines
+2107b2656e	wrong	"2" names no category
+e892f2d9bd	wrong	12.6% vs gold 30.8%
+ff91f48df4	refused	declines
+29342daf2a	refused	declines
+d1874c3582	refused	declines
+026f4ef8eb	refused	declines
+90635322ea	correct	US +3.0% vs intl -0.6%
+2a71db748a	refused	declines
+fbe774e7e1	refused	declines
+0788d62afb	refused	declines
+d992971d99	wrong	"3 percentage points" then 1: conflicting
+99f3257f24	refused	declines
+da3b662f42	wrong	says declined, then unchanged; gold improved
+57f3f8bfbb	refused	declines
+7110e5f37c	refused	declines
+5885828b60	wrong	1.30 headline then 1.33: conflicting
+fc4174776f	refused	declines
+1862a95bef	correct	packaging
+3bb3e95b16	refused	declines
+44eaddb3dc	refused	declines
+f4ac281fe4	partial	"I don't know" and "not relevant", then says consistent
+fc0908e734	correct	2,018
+57e401371e	refused	declines
+126aa87632	correct	$20B
+b4d31e2e94	refused	declines
+6f2b8636aa	refused	declines
+24c0a38232	wrong	$700M total vs gold $77.78M remaining
+5ce5023dce	correct	2,018
+77be4e0a9c	refused	declines
+934a46a7aa	refused	declines
+973336482a	wrong	5.00 headline then 3.46: conflicting
+d1837da382	wrong	12.3% vs gold 65.4%
+68d409845d	refused	declines
+d768a7e1e3	wrong	$700M total vs gold $77.78M remaining
+ffecaebf96	correct	operating activities
+23d82bc020	refused	declines
+83aa7bd6bc	wrong	12.3% vs gold 2.8%

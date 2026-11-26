@@ -1,0 +1,27 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 4406.50it/s]
+2026-11-26 09:44:52 | retrieval metrics dl_el: 900 rankings, rerank 30s
+2026-11-26 09:45:16 | retrieval metrics dl_w250: 600 rankings, rerank 23s
+2026-11-26 09:46:00 | retrieval metrics plain_w250: 1200 rankings, rerank 44s
+2026-11-26 09:46:55 | retrieval metrics rv_el: 1800 rankings, rerank 54s
+2026-11-26 09:47:29 | retrieval metrics rv_w250: 1200 rankings, rerank 33s
+2026-11-26 09:48:01 | retrieval metrics rv_w500: 1200 rankings, rerank 32s
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 6696.96it/s]
+Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 4700.77it/s]
+2026-11-26 09:48:31 | generation metrics Qwen3-0.6B__oracle: 2 answered, 8 NLI pairs
+2026-11-26 09:48:35 | generation metrics Qwen3-0.6B__rag5: 9 answered, 120 NLI pairs
+2026-11-26 09:48:40 | generation metrics Qwen3-1.7B__oracle: 118 answered, 214 NLI pairs
+2026-11-26 09:48:52 | generation metrics Qwen3-1.7B__rag5: 120 answered, 610 NLI pairs
+2026-11-26 09:49:04 | generation metrics Qwen3-4B-Instruct-2507__oracle: 127 answered, 592 NLI pairs
+2026-11-26 09:49:07 | generation metrics Qwen3-4B-Instruct-2507__rag1: 53 answered, 119 NLI pairs
+2026-11-26 09:49:57 | generation metrics Qwen3-4B-Instruct-2507__rag10: 88 answered, 2830 NLI pairs
+2026-11-26 09:50:12 | generation metrics Qwen3-4B-Instruct-2507__rag3: 85 answered, 816 NLI pairs
+2026-11-26 09:50:39 | generation metrics Qwen3-4B-Instruct-2507__rag5: 90 answered, 1505 NLI pairs
+2026-11-26 09:51:01 | generation metrics Qwen3-4B-Instruct-2507__rag5_dense: 72 answered, 1225 NLI pairs
+2026-11-26 09:51:22 | generation metrics Qwen3-4B-Instruct-2507__rag5_el: 69 answered, 1225 NLI pairs
+2026-11-26 09:51:48 | generation metrics Qwen3-4B-Instruct-2507__rag5_n1: 82 answered, 1460 NLI pairs
+2026-11-26 09:52:15 | generation metrics Qwen3-4B-Instruct-2507__rag5_n16: 87 answered, 1485 NLI pairs
+2026-11-26 09:52:27 | generation metrics Qwen3-4B__oracle: 133 answered, 600 NLI pairs
+2026-11-26 09:52:51 | generation metrics Qwen3-4B__rag5: 96 answered, 1385 NLI pairs
+2026-11-26 09:53:01 | generation metrics Qwen3-8B__oracle: 126 answered, 488 NLI pairs
+2026-11-26 09:53:24 | generation metrics Qwen3-8B__rag5: 90 answered, 1295 NLI pairs

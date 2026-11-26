@@ -1,0 +1,50 @@
+72bda51032	wrong	14.3% vs gold 2.8%
+7a3977bcd1	wrong	3.08 vs gold 6.25 (own inputs give 6.25)
+bf8b19a256	correct	$20B
+6902105b7b	refused	declines
+5fc8a71265	refused	declines
+736addd890	refused	declines
+e575f2e971	wrong	1,043.3 vs gold 1,616
+42156df207	wrong	says no; gold yes
+f649b84a4a	wrong	yes, but wrong person/company (gold: ex-Ulta CEO)
+9bba310d4b	refused	declines
+c6065d924b	correct	11,588
+5e1cc77df7	refused	declines
+97cd0049d2	correct	12,645
+bde1d4e441	wrong	5.8 vs gold 2.7
+1455e4bd54	refused	declines
+4a7243e213	refused	declines
+a2fb1b06ae	refused	declines
+b72ce140a7	correct	Las Vegas Strip
+1eb91acd18	refused	declines
+690d41478f	refused	declines
+73cc1fdc15	correct	1.57, healthy
+2fa0fd7d3a	refused	declines
+25c74e73e2	refused	declines
+cc29e66116	correct	US, EMEA, APAC, LACC
+090af5b5c9	correct	3,190.8 and 3,215.4 both within 2% of 3,215
+9d2645dc39	refused	declines
+588835023f	correct	31.0% vs 30.8%
+fe1e709bb3	refused	declines
+a57ade70d8	refused	declines
+07cf19f278	refused	declines
+9f4004d3da	wrong	8,910 headline and 12.42% vs gold 16.5%
+98d9eaaa37	correct	yes, 1,874 -> 1,093
+cdccc59cd7	refused	declines
+70dd6e350b	wrong	0 vs gold $411M
+45893405d6	wrong	"5" gives no answer
+ff1531dfcb	refused	declines
+65dfddb574	correct	$93M, $81M employee (87%)
+5345510023	refused	declines
+63cf3dda52	refused	declines
+5163697c3b	partial	$389M (labelled billion) vs gold $0.40B
+33c53a8654	correct	Consumer Health
+759eab8b89	wrong	57.0% vs gold 55.1%
+cb12edaf62	refused	declines
+17e3a2ded2	refused	declines
+3b69ab8eb1	correct	Xilinx intangibles amortization
+9357ad94be	correct	operating activities
+959c679412	correct	yes
+40dfd2cee1	refused	declines
+10833b6e88	refused	declines
+6d397cbc0e	correct	matches gold product list

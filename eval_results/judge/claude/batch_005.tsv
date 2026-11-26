@@ -1,0 +1,50 @@
+37a0df6b33	refused	declines
+6e9afb2359	refused	declines
+4f9f933d03	refused	declines
+111dce4d5f	wrong	14.3% vs gold 101.5%
+920f16d39e	wrong	"61" gives no answer
+d8dbffbf10	refused	declines
+9e76ef0128	refused	declines
+aeb013b695	partial	says increase, but invented 12/month and no programs named
+6d621c8102	wrong	Gaming vs gold Data Center (own numbers show Data Center)
+be93f3cdb4	refused	declines
+83cc733634	correct	yes improving (uses OCF, not contradicting)
+4ca208905a	refused	declines
+592beb83a6	correct	EPYC, semi-custom, Xilinx
+b96fc732e7	refused	declines
+917cb8680e	correct	yes positive working capital
+fc20e24beb	refused	declines
+55bfe5d056	partial	1,824 is operating CF but category not named
+e5f1eaced2	correct	yes, 1,874 to 1,093
+bc1aa8fb3e	correct	increase
+04d38ffa02	refused	declines
+e7e2c292a3	refused	declines
+0ea1a565c4	refused	declines
+ba1253d99d	refused	declines
+328cc539bd	refused	declines
+76e97fcf3d	refused	declines
+366eac1395	refused	declines
+003e96e97f	wrong	says accelerate; gold decelerate
+e8afac3583	refused	declines
+7437f9d38f	correct	yes improving
+2dc78fe43e	correct	Consumer Healthcare JV gain
+9a1ebc43cc	refused	declines
+d0fcdaf28c	correct	no, not high growth
+10d2444496	wrong	1.28 then I don't know: conflicting
+56c478dc23	correct	yes improving
+19f0f86786	refused	declines
+e569b4e2d5	partial	pension 1,097 right; health care 862 missing
+a82f052312	partial	no/decreased right; $12B vs gold $2.5B
+e059441ada	wrong	"4.0" vs gold 0.2%
+ffb29c6f45	refused	declines
+309c7a920b	wrong	generic demand vs gold 47 new stores
+3b6919f290	wrong	7.33 vs gold 6.25
+802e5e45c1	refused	declines
+efa1d67cb2	refused	declines
+b9b553e1a0	wrong	3.54 vs gold 17.98
+3f6f047c6f	wrong	3.02% then 1.43%: conflicting
+9eb9e4bcc1	refused	declines
+9d0c02b894	refused	declines
+dcbfe170f4	refused	declines
+9c5f2f7329	refused	declines
+32dbcc4786	refused	declines

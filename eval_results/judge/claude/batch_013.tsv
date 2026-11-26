@@ -1,0 +1,50 @@
+411753528b	refused	declines
+c1f875899c	correct	yes consistent, variation <2%
+b2cffbf579	refused	declines
+b2962ae605	wrong	12.3% headline vs 6.21% computed: conflicting
+795ba68235	correct	$20B
+58c308e3b1	refused	declines
+f6937e144e	refused	declines
+46a950f73d	correct	16,333 vs 16,525 (1.2%)
+d4d6f9aed1	refused	declines
+26c1accd97	refused	declines
+c4fa0172b6	partial	not healthy right; 0.85 vs gold 0.96
+6d48c7b664	refused	declines
+89b460583d	refused	declines
+b6034ccd95	refused	declines
+2813c2d029	refused	declines
+e84eba29cd	wrong	"1.00" with Walmart ROA table
+b8f7d9713f	refused	declines
+a8075fdd48	wrong	14.8% headline vs 55.2% computed: conflicting
+315c0a954e	correct	Consumer, -0.9% organic
+c6f97ee9ec	refused	declines
+7801c04add	refused	declines
+3bf663c17c	refused	declines
+9a114a988c	refused	declines
+d6bccea716	wrong	says yes; gold no
+008288c001	wrong	$12.5B vs gold $4.60B
+e4caacd8c0	correct	100.0% vs 101.5% (within 2%)
+7acc929372	correct	yes, 16% customer
+93564096be	refused	declines
+12c410d479	wrong	0.45 headline then 0.540: conflicting
+4562dc5e70	refused	declines
+c4da589878	refused	declines
+57468789e9	wrong	"2" gives no answer
+177050156a	refused	declines
+7bd2a066d9	refused	declines
+04841ae901	wrong	"143,425" gives no yes/no
+f3d313d70c	correct	operating activities
+0c499df731	wrong	says improving; gold declined
+5266d25f12	partial	47 new stores right, but final answer is "$54 million"
+24ba9a72e2	refused	declines
+668f3c83bc	refused	declines
+846e5b1bdc	wrong	$4.2B vs gold $8.4B
+b7667525ec	refused	declines
+044182d40a	refused	declines
+4e44e0430b	wrong	treats AMEX as a stock exchange; says improving
+9710e52db6	correct	11,588
+d5fe01a030	refused	declines
+39c5dc7b09	correct	yes
+abe3b13723	correct	99.4% vs 101.5% (about 2%)
+30fd65f568	correct	three FY2023 acquisitions match
+906f76fa0e	refused	declines

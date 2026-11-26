@@ -1,0 +1,50 @@
+b9c8921ae3	correct	5,409
+aaada6e5bd	refused	declines
+4afa60ba60	refused	declines
+95cab24efc	wrong	"3" names no activity
+14606bccf5	correct	5,818
+2de4da0f81	refused	declines
+16a9c23208	refused	declines
+d610008514	wrong	deferred tax $34.4B vs gold customer deposits
+d2dc5f4d0f	refused	declines
+29bfe6acc2	wrong	3.3% vs gold 1.9% (own inputs give 1.9)
+decd82abb8	partial	employee/fixed asset/other costs; no 87% employee share
+0d19863377	refused	declines
+ec8b9625c0	wrong	"12,685" names no liability
+e0ef6d5a7c	wrong	4,272 (receivables) vs gold 16,525
+8ef1e5ca29	partial	US plus broad regions, not EMEA/APAC/LACC
+403185150d	correct	three notes listed
+f6b6004aa6	correct	yes positive (inferred from 2021)
+5fe5487653	wrong	says increased; gold decreased
+3f2a60e051	wrong	says positive; gold negative
+2250a80a6c	correct	Trillium, Array, Therachon
+cd3f26a52b	correct	1,615.9
+38af3a4a4e	refused	declines
+78bb395a75	refused	declines
+9c430bdb77	wrong	21,123 (2015) then I don't know: conflicting
+7bb47a300c	refused	declines
+a7c5198aa8	correct	no, modest growth
+e5e5839596	correct	5,409
+8c6f2cc906	refused	declines
+f9ff456f98	refused	declines
+48fdfe150c	wrong	13.2% vs gold 7.9%
+895d9d924c	correct	$13.2B
+6238db4944	correct	Consumer Health
+69a68cc627	wrong	3.1% vs gold 7.9%
+ac8d513498	wrong	1% reported growth vs gold flat real growth
+3ca95f1d22	refused	declines
+5949ba6461	wrong	"10" names no debt type
+f2cf966ec3	wrong	3.1% vs gold 2.8%
+b7440778aa	correct	59,268
+3752e032d4	refused	declines
+43aa8c779a	refused	declines
+ef0c1885a3	wrong	-1.4% vs gold 0.2% (own figures give +0.19)
+6bc1727d5d	correct	Consumer Health
+35157ab9b2	refused	declines
+6f045ce433	wrong	says no (confuses seasonality); gold yes
+8656088565	wrong	"7 percent" headline then 1 point: conflicting
+be74dbfc94	correct	yes, cash dropped
+d056c0daaf	refused	declines
+88febfd64c	refused	declines
+24262dbb31	correct	yes, 20.0 -> 20.1; stray "6.9%"
+20be4f385a	correct	1.46% = 0.0146, rounds to 0.01

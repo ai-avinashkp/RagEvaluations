@@ -1,0 +1,50 @@
+7569bf3dbe	refused	declines
+01252def1a	refused	declines
+ceb5eb585e	refused	declines
+d562b186ed	refused	declines
+4fd09973e6	refused	declines; gold is "no acquisitions"
+d5126d81f6	refused	declines
+1bfe1ecb11	refused	declines
+2f00929598	partial	lists APAC, LatAm, Europe, AMESA but omits North America; garbage prefix
+39ad9bb437	refused	declines
+bd0912e15c	refused	declines
+227fb3a80a	refused	declines
+815ceadb2a	refused	declines after partial context
+16b3b03ad3	correct	yes, customer concentration reported
+238d5242fb	wrong	headline 3,676.2 conflicts with computed 3,215.4
+01fcfc0187	wrong	23.4% vs gold 30.8%
+5f551cb059	refused	declines; gold says gross margin not useful
+11323301a2	wrong	"2.860" does not match 1,097 + 862
+1a4b66fafb	correct	yes, 1,874 to 1,093 drop
+affdde386d	refused	declines
+3840c09c0d	refused	declines
+d2122ce30a	wrong	headline 1190.2 conflicts with 3,215.4 in reasoning
+824a5ae684	correct	yes, retention high
+dc7b336730	partial	reason (strong start) right; spurious "3 percent" headline
+bb6d05cc55	refused	declines
+e6e4815008	wrong	states 30.5%, computes 5.43%, then IDK: conflicting
+27aa5ef5c7	refused	declines
+0b48eec5ac	refused	declines
+5a5ff17970	refused	declines
+61d4c94bac	refused	declines
+de3468ebc9	correct	47 new stores
+470f337271	correct	12,645 matches
+492f5cd8a6	refused	declines
+6a12696152	correct	yes, 737 MAX crash litigation
+eeba912098	refused	declines
+67bf6ed801	refused	declines
+2f8c2b4ec7	partial	US and outside US; not the EMEA/APAC/LACC segments
+b4f550d97c	wrong	1.13 vs gold 17.98
+5562e8eb99	refused	declines
+86eb3b7929	wrong	27.9% vs gold 30.8%
+5f3624e6cd	correct	5,818 matches
+86144160a3	wrong	headline 2018 then concludes I don't know: conflicting
+8129d11fd3	correct	cross currency swaps, 32,502
+adc71a0942	refused	declines
+03a8eaf702	refused	declines
+0b529c07eb	refused	declines
+f858100c15	refused	declines
+f24e7116d7	wrong	23.4% vs gold 16.5%
+d62fd5d8d8	refused	declines
+7bbc2e7370	refused	declines
+872b2f849c	refused	declines; gold is "none"

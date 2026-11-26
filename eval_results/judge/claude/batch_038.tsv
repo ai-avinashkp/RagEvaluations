@@ -1,0 +1,50 @@
+7b11513372	correct	Data Center
+2ba22ecac0	correct	no, decreased
+01cb58cbcc	wrong	says no, wrong person; gold yes
+b2ee68583e	wrong	59.45 vs gold 93.86
+35db818ae5	refused	declines
+9fe17e6532	refused	declines
+542a0ce1b4	refused	declines
+7e4254ff10	wrong	1,384.2 vs gold 382
+96920e69f0	refused	declines
+b2ffc5a0b9	refused	declines
+32a7313726	refused	declines
+8f0bfe433c	refused	declines
+6a3d77a1d8	refused	declines
+be8fb21793	correct	$8.4B
+b3f0f19151	refused	declines
+a71985550e	refused	declines (adds a wrong claim)
+ad13a12ab5	correct	region list matches
+5b193b3560	refused	declines
+6ad854e052	correct	$13.2B
+77a8649c4e	wrong	21.4% vs gold 7.9%
+f3cb340450	correct	$411M
+6979d8178b	wrong	says yes; gold no
+92878968c9	correct	operations $5,841M
+be33fad54a	wrong	$12.0B vs gold $20B
+6e4c2e21db	wrong	3.05 vs gold 0.68
+d9f1262462	refused	declines
+ca983a11f1	refused	declines
+529ccdb277	refused	declines
+1694850a04	refused	declines
+94bc7b4863	refused	declines
+de0495c32b	wrong	says capital intensive; gold no
+00b3030c4f	wrong	"596" / 0% vs gold 30.8%
+61515362d5	refused	declines
+cb014e6b96	refused	declines
+b51679ecaf	correct	Current Health and Yardbird in FY2022
+0dbd8c498f	wrong	U.S. vs gold Developed Rest of World
+cf811d5bb7	wrong	2,912,853 is not the ratio
+b21b40c382	wrong	"10.6%" no direction
+a4b75ba71a	refused	declines
+d933a18ae0	partial	US, Canada, UK; not EMEA/APAC/LACC
+d25e2c979f	refused	declines
+cb2b49d18e	correct	4.63B vs 4.60
+2737aabca3	wrong	North America vs gold MGM China
+025e640fbc	correct	US +3.0% vs intl -0.6%
+6b7643a9ec	correct	cross currency swaps $32,502M
+70e5310520	correct	yes
+d897faf47c	wrong	invents drivers (says margin up)
+c5a04c49ef	wrong	right driver then "I don't know": conflicting
+da8216c00b	correct	3,215.4
+cdd00e7235	refused	declines

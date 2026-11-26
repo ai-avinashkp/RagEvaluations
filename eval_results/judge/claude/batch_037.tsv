@@ -1,0 +1,50 @@
+31d28b5a82	refused	declines
+b6e812fcb1	correct	operating activities
+543ad48655	refused	declines
+457dee9452	refused	declines
+69af79fcb0	wrong	Health Care vs gold Consumer
+056308da35	refused	declines
+441f87a5d4	refused	declines
+f05c39b25e	correct	MGM China
+014ba68c4a	correct	1,577
+1b12101df3	refused	declines
+7206b08738	correct	Las Vegas Strip
+8b59ec953f	correct	3,215.4
+f5c93b3efa	refused	declines
+aa8b7851c8	refused	declines
+40eb566a83	partial	healthy yes, but 1.4 vs gold 1.57
+0e51949e56	wrong	16.3% vs gold 101.5%
+5c73c213cf	correct	Consumer, -0.9% organic
+3ad95c4ab3	refused	declines
+071295097e	refused	declines
+64e7fc2aaa	refused	declines
+e33679ec82	wrong	8,570 vs gold 9,068
+9ec274780f	wrong	$3.8B vs gold $4.60B
+b65053b828	wrong	3.33 vs gold 0.68
+606f959b55	correct	2,018
+9605707f08	refused	declines
+3dc82aa695	wrong	"$3.89 billion" (10x unit error) vs gold $0.40B
+c3ad0b3e54	wrong	1,342,538 vs gold 303
+2f95124fee	correct	yes, Mary Dillon ex-Ulta
+35083853ac	correct	Developed Rest of World
+41b6f082aa	wrong	-0.4% vs gold 0.2%
+bea003d789	correct	Consumer Health; stray "9."
+3a21533135	refused	declines
+d8769e168e	correct	no, not high growth
+7f9566aebc	partial	yes, but says 59% (gold 39%)
+5daf3152e9	correct	yes, VaR 54 -> 47
+b6f9157bdb	refused	declines
+8ccd920606	refused	declines
+b4e5f5c53c	wrong	1,935 headline then 6.19: conflicting
+d272ad576d	wrong	5,007 vs gold 59,268
+efc4c930ff	partial	gives FY2022 rate 23% only, no change
+17885eb427	correct	yes, 737 MAX matters
+f5562a8e5d	refused	declines
+ef778f7ecd	refused	declines
+7b05a8b207	refused	declines
+53538479d4	refused	declines
+486f87512e	correct	1,615.9
+6e9f51a88b	correct	yes, $0.0025 quarterly
+a724917601	refused	declines
+0b933877d6	wrong	6.5 vs gold 4.2%
+b970d31943	refused	declines

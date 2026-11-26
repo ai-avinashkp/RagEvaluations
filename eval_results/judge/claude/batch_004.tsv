@@ -1,0 +1,50 @@
+4f0b7ba3dc	refused	declines
+4e0e4d57ea	refused	declines
+81465bb5fc	correct	4.2% matches (reasoning flawed)
+101f54554e	refused	declines
+95b7768d80	wrong	yes, but invents BioNTech acquisition; gold Consumer Healthcare JV gain
+53a85382a2	correct	no, 3.6% -> 3.5%
+8c18a2fb88	wrong	says yes, then computes negative: conflicting
+a37bba1723	refused	declines
+275a347912	refused	declines
+9e15aff5eb	wrong	1.26 vs gold 1.33
+2a0714a1b2	correct	yes positive working capital
+7c09083ca1	wrong	long-term debt vs gold customer deposits
+6d57379f24	correct	0 matches
+3a544d902c	refused	declines
+174745e5e6	refused	declines
+6d0a246b12	correct	40.0% vs 39.7%, within tolerance
+91c5f209db	correct	no, debt decreased
+43fe2dd334	refused	declines
+1bc6d80eb3	correct	yes, VaR decreased
+25392db5b2	correct	operating activities
+993f252aa9	correct	yes
+817a5cf275	refused	declines
+06c8a3beea	refused	declines
+b9c853b03b	correct	yes, stable and rising dividends
+08e650bf4a	wrong	headline 2,097 vs 1,097 in text; health care part missing
+38fe45bb21	wrong	0.85 then I don't know: conflicting
+42ab647fce	refused	declines
+9b0a8fa834	refused	declines
+a2c3d2f0ae	refused	declines
+480009ec56	refused	declines
+0d7e0e5af6	correct	packaging
+212e2b5d2e	partial	United States, not Las Vegas resorts
+7d15da88ae	refused	declines
+50d2a7d011	correct	4.625B vs 4.60
+74838a4b89	refused	declines
+f2ad14847e	correct	0.82 vs 0.83
+b9aa104a51	refused	declines
+96b77b8915	refused	declines
+ba2da765f9	refused	declines
+206c31021c	wrong	"11.5%" gives no yes/no
+af5b555446	refused	declines
+417b3d9fad	wrong	1,263 (net income) vs gold 1,832
+1405a160ef	wrong	consumer banking vs gold Corporate
+5d8edadb0a	refused	declines
+d88df679ae	refused	declines
+65b259a2ac	refused	declines
+42f5eb28bd	correct	customer deposits
+5260e31413	refused	declines
+668f5e5849	refused	declines
+06937abb65	refused	declines

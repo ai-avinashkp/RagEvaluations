@@ -1,0 +1,50 @@
+e888e3de9a	refused	declines
+d9ce1235f2	wrong	says improving; gold declined
+cb74d092dc	correct	$8.4B
+485c6ed840	refused	declines
+8f8c1f9367	refused	declines
+de376f4ed5	refused	declines
+71e6b775bf	refused	declines
+c0338dfada	refused	declines
+8aecab3cc9	correct	8,738 million = 8.74B
+82cd744729	wrong	0 vs gold $411M
+5e321398bc	refused	declines
+9e675cee38	wrong	"11.3%" names no segment
+389d04b8fb	refused	declines
+25e67c8555	refused	declines
+92959819d2	wrong	10.2% vs gold 0.4%
+a72effedbb	refused	declines
+1748b84840	wrong	1.24 vs gold 0.8
+f0bf4d6dc3	wrong	table dump, no comparison
+8fb4444c3d	partial	no/decreased right; amounts wrong
+8792809996	refused	declines
+50f8a012f6	refused	declines
+785d30072f	correct	yes
+d1a9d222ee	partial	CPUs/GPUs/APUs/embedded; misses DPUs, FPGAs, semi-custom
+c6f9bbe349	refused	declines
+1bc2dfeca6	correct	24.43 vs 24.26
+e30355599f	correct	yes capital intensive
+0e1005509a	refused	declines
+65bf99fbd1	refused	declines
+aeca729005	correct	operating activities
+f55d9df35c	wrong	61,666 vs gold 32,780
+fb352e67ad	correct	47 new stores; stray "7.0%"
+04e6b5591c	refused	declines
+62dc36c90e	wrong	says increased; gold decreased
+8fc824e43d	correct	yes, ongoing litigation
+8ccfa03af5	wrong	30% vs gold 36%
+7be963ff35	partial	Consumer Health right, but "Lipitor" is false
+23c53f06ed	refused	declines
+d470a048c3	refused	declines
+c218da0721	partial	yes, but $0.36 vs gold $0.01
+55cabd6e64	correct	yes, 4.8% -> 5.3%
+f1b9681206	correct	yes grew (figures invented)
+86c422087a	refused	declines
+d82253d6e4	partial	magnitudes 0.6 / 14.8 right, signs differ
+ff289a9892	wrong	34.1% vs gold 39.7%
+2bfdf2a12b	wrong	16.5% / 18.3% vs gold 0.62% / -14.76%
+31c214e952	wrong	57.00 vs gold 63.86
+fc39954cb8	refused	declines
+496ec02b8e	correct	yes, 16% customer
+e293297381	refused	declines
+9d1cfb5656	correct	2.72 vs 2.7

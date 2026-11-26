@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+data/raw/
+data/parsed/
+data/pages/
+*.log
+
+# local notes / machine-specific
+CLAUDE.md
+hpc_manifest.md
+.vscode/
+eval_results/judge/gemini_run.log
+
+# keep the run logs of the evaluation
+!eval_results/raw/logs/*.log

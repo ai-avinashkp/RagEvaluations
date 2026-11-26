@@ -1,0 +1,50 @@
+04a26e8edb	correct	Consumer Health
+47cc76f322	refused	declines
+a439cd4679	refused	declines
+485925f68d	correct	yes, a change
+ac303e9977	refused	declines
+f7670ffba1	refused	declines
+aebfa166f5	refused	declines
+ba91c95059	refused	declines
+73623fca67	partial	US plus countries, not EMEA/APAC/LACC
+45c6973a43	wrong	says decreased; gold increased
+590aa5296c	refused	declines
+957f6d2878	wrong	Commercial Banking vs gold Corporate
+0ec9f6a61e	wrong	1.00% vs gold 101.5%
+881fda0f24	correct	Corporate, -473
+9db1b86f15	refused	declines
+47767ec731	refused	declines
+da781b2104	wrong	says capital intensive; gold no
+5887bdabdf	correct	yes, 737 MAX lawsuits
+66f246176d	wrong	"14,871" names no segment
+21651e2c67	refused	declines
+e9dd325d29	refused	declines
+e2c0671ce2	refused	declines
+62967f4f23	correct	Las Vegas Strip
+5e62053eb7	wrong	says capital intensive; gold no
+5c0b453e10	refused	declines
+7d0d90755b	refused	declines
+8b3b3c55fd	correct	Trillium, Array, Therachon
+726273320a	correct	Data Center
+59bc831782	refused	declines
+7aebd6cdd1	refused	declines
+03e5df97b3	wrong	22.0 vs gold 42.69
+6f9a643811	correct	operations
+e25757f1a3	wrong	wrong growth figures; gold US +3.0% vs intl -0.6%
+d8cf2f83a0	correct	strong start / better-than-expected Q1
+44edc7437f	refused	declines
+b952cc360f	wrong	"No" then "yes, Johnson": conflicting
+7152b3cb37	wrong	says improving; gold declined
+38802a0020	wrong	CCB vs gold Corporate
+02447d8afb	partial	says not useful but invents drivers first
+8a39d45d79	wrong	12.5 vs gold 7.9%
+4b57f2efe6	correct	yes, a change
+e24e0766ed	refused	declines
+616020a2c9	correct	16,525
+d36a420ded	wrong	3.41 vs gold 24.26
+5e0d3df9b6	wrong	7.6 vs gold 2.7
+3ed6a97264	wrong	2.46 vs gold -0.02
+8184933e74	correct	yes cyclical
+1e00fed0ca	correct	yes
+91a8e67bbd	refused	declines
+7c357f98a4	refused	declines

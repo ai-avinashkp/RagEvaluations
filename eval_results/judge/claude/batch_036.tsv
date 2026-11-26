@@ -1,0 +1,50 @@
+666f5185ca	refused	declines
+47efac4d9d	refused	declines
+f1a710c19d	refused	declines
+621f340ccc	refused	declines
+9e7705342e	correct	5,466.31
+293bb9477c	wrong	10.5% vs gold 6.2%
+569e46bc8a	wrong	4.5% (adds content amortization) vs gold 5.4%
+d0249c6e5a	refused	declines
+35e2331d1b	wrong	says improving; gold declined
+0e24dec0e4	partial	787 rate only; misses 737 and 777X
+b5a40d28ef	correct	yes positive
+b2f88d116d	correct	consistent, variation ~1.07%
+a498f25043	refused	declines
+d50689158f	wrong	"Radeon segment" vs gold Data Center
+1f3d31a2ea	wrong	says improving (own numbers fall); gold says metric not useful
+1934f282a2	refused	declines
+b6a3c5834e	wrong	"Yes" then "No": conflicting
+c4c577770b	refused	declines
+f32cac5d91	wrong	3.5 vs gold 2.7
+119dd952f0	refused	declines
+3f51319d91	refused	declines
+e71f5d45ad	partial	Data Center only; misses semi-custom and Xilinx
+8a7676ffba	refused	declines
+98ebef37d9	refused	declines
+593f471d94	wrong	"27" names no region
+770d8e6869	refused	declines
+7a86dc02a8	wrong	1140 vs gold 77.78
+93e753b288	wrong	says declined; gold improving
+e0c22fed50	refused	declines
+853dd10bee	wrong	1.8% headline then 0.2%: conflicting
+0f3f6945ac	refused	declines
+af54db4727	refused	declines
+b189ede316	wrong	"19.9%" names no segment
+c68293557b	refused	declines
+1049a7e22f	wrong	11.00 vs gold 3.46
+7fed3d2f1f	refused	declines
+f005f0ea0a	wrong	invents drivers, says metric useful
+5e58883622	wrong	says no; gold yes
+073a5df7a6	wrong	38.42 vs gold 42.69 (own inputs give 42.69)
+b5ce855a0f	correct	55.1%
+7fe4b0a8c7	wrong	3.42 vs gold 1.33
+aa435accfa	refused	declines
+e8c18e3893	refused	declines
+b8730aaaaf	wrong	2.97 headline then 0.83: conflicting
+56c22aeb18	partial	US +3.0% right; intl +9.1% vs gold -0.6%
+79695a4503	refused	declines
+33c377c592	correct	operating activities
+d19f79fee1	refused	declines
+ae76011efd	wrong	"2" and index names; gold none
+a6fd22eb19	refused	declines

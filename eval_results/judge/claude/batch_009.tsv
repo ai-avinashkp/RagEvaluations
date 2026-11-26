@@ -1,0 +1,50 @@
+8db954e7ec	refused	declines
+1350ca815d	refused	declines
+fadce89202	wrong	"computing" 38.5% vs gold Data Center
+492d4e0ee6	wrong	says debt increased; gold decreased
+558a953e48	correct	yes, cyclical airline industry
+8f4a55181f	partial	magnitudes 0.6 / 14.8 right, signs differ from gold
+6f9594c48c	refused	declines
+c78bfe9130	wrong	-31% / 743% nonsense rates
+510adc458b	refused	declines
+d3df50a242	wrong	9,894 vs gold 16,525
+5dc219d914	correct	yes, stable rising dividends
+41b08da01a	refused	declines
+ae3212770c	refused	declines
+a492d5eba1	refused	declines
+8a57f55d85	wrong	says no; gold yes (16% customer)
+a823b3f6d2	wrong	says healthy 1.3x; gold 0.54 not healthy
+5ce87ce43c	refused	declines
+6e6c91338a	correct	operating activities; stray headline number
+9bc41ef3f8	refused	declines
+55e19b4cd9	refused	declines
+c23681f27e	refused	declines
+b70690b7b0	wrong	"8%" is not the reason
+4c946d1850	refused	declines
+f4fcece70e	partial	CPUs/GPUs right, misses DPUs/FPGAs/SoC, adds app processors
+10d856708f	correct	65.3% vs 65.4%
+70a3ce40c1	wrong	16,340 vs gold 11,588
+9674314eb5	refused	declines
+bbe9b68d89	correct	packaging
+53ff71282c	correct	5,409
+65a09e7db4	refused	declines
+ed13b9ed33	correct	yes, 65th consecutive increase
+9db9745e5c	refused	declines
+e93c120f88	refused	declines
+c342a50925	refused	declines
+f789a14b39	correct	4.2%
+7bfd39bfda	correct	20% -> 23%
+e3cda2201a	refused	declines
+1d42f20efa	refused	declines
+1571754f6f	refused	declines
+e141a22984	refused	declines
+c49c3e9fba	correct	0.80
+ebd04ccd34	partial	healthy yes, but 1.2 vs gold 1.57
+827e60d33a	refused	declines
+eb0b10e95c	wrong	45.23% headline then 5.44%: conflicting
+307dcebbac	correct	0.66
+8f3725b424	refused	declines
+edf1dc9206	correct	787 to 5/mo, 777X resumes, 737 up
+16a21acbe0	refused	declines
+120689a8e2	refused	declines
+deb6210aa3	partial	yes, but PPNE misdefined and its numbers fall

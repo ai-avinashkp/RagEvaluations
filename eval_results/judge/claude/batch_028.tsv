@@ -1,0 +1,50 @@
+5bdbc29929	correct	matches gold product list
+896a61cfa8	refused	declines
+6022f4ec77	refused	declines
+2b585e9e58	refused	declines
+fdefc29eb7	correct	yes positive; stray "1 1"
+f03017f2bb	correct	yes cyclical
+27b521789a	refused	declines
+757adf8778	wrong	-0.62% vs -0.15%; gold 0.62% vs -14.76%
+cc87c1f3aa	wrong	"2" vs gold 9.5
+41a17ac71b	correct	no acceleration (muddled figures)
+3096061ff2	refused	declines
+9eebb356c1	wrong	number dump, no percentage
+6f1716baab	refused	declines
+ce6382a158	refused	declines
+812369f97b	wrong	2,345 vs gold 1,832
+799facd96f	wrong	0.02 headline then 0.01: conflicting
+d4b3eb7e98	wrong	18.3% then 16.4% vs gold 30.8%
+7e5f05bf2e	refused	declines
+ecf40d2be3	refused	declines
+d3e0cb205a	refused	declines
+82a6f62389	wrong	4.5% vs 7.2%; gold US +3.0% vs intl -0.6%
+2fbdbab4c3	refused	declines
+5b0ff559e2	correct	yes, $0.0025 quarterly
+0bdac9ec50	wrong	"No" then "Yes": conflicting
+7c398f8bf5	wrong	says positive; gold negative
+0cf0ea1eb6	wrong	2,175,000,000 vs gold $8.4B
+64afd10727	correct	12,645
+ad0caf6cf4	refused	declines
+fa6964111e	wrong	"2,603" names no segment
+d01e64b1a9	refused	declines
+795340b6a2	partial	general description; no 87% employee share
+01147c339d	refused	declines
+b3f3fd6258	refused	declines
+511196e324	correct	5,466,312 thousand = 5,466M
+67c2b67d5a	wrong	Commercial Banking vs gold Corporate
+02e19c04a1	correct	three notes (plus common stock)
+628b259e77	wrong	says increased (uses total liabilities); gold decreased
+3abe4aa62c	correct	0
+d035f2f621	wrong	21,664 vs gold 12,645
+cb8e9963ab	refused	declines
+f7f7544b24	correct	yes stable dividends
+0bb46988cb	refused	declines
+63f06efd85	wrong	says investing; gold operations
+85e996820a	wrong	generic drivers; not gold's drivers
+beb982e0f8	refused	declines
+74c8b13cc0	refused	declines
+7e130e5b0a	partial	correct inputs, but average cut off
+4755bb33e0	correct	2,018
+b652d94b96	correct	65.3% vs 65.4%; headline is an input value
+4fe4857840	refused	declines

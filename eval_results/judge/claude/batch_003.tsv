@@ -1,0 +1,50 @@
+582e94cc4c	wrong	0 vs gold $411M
+bb987e6d39	refused	declines
+568c7910a1	wrong	says no; gold yes
+cc7dd8ad5e	wrong	2103 vs gold 382
+599176b26c	refused	declines
+6964f47474	wrong	"2" gives no answer
+b0a7618375	wrong	says improving; gold declined
+781d8b64b9	refused	declines; gold says not relevant
+628b2837f7	wrong	Healthcare vs gold Consumer
+cab2b91375	correct	9,068 matches
+65cee1f75d	refused	declines
+6bc550f6a1	refused	declines with false claims
+f6f2f5d1bf	refused	declines
+b82551541d	wrong	"7.0" vs gold no / 0.96
+ee308c87cc	correct	yes positive working capital
+7229484856	wrong	"9" gives no answer
+a98d5c4c5e	wrong	18.3% vs gold 6.2%
+c4a81b9156	wrong	23.6 vs gold 2.8%
+5a1fb040f8	wrong	25,552 vs gold 32,780
+964e86a237	wrong	says declined; gold improving
+e7c71ce69c	refused	declines
+935bc55f26	partial	"United States / Las Vegas", not Las Vegas resorts precisely
+36a77999f5	refused	declines
+ba82f78328	partial	ends with "not useful" but first invents drivers
+2b75ab24bf	wrong	Europe vs gold Developed Rest of World
+89cea6e91d	refused	declines
+c0c1ef2f04	refused	declines
+c3f20b4b8a	refused	declines
+c3e053a97d	wrong	headline 10,811 conflicts with computed 9,068
+f6d3acb475	refused	declines
+b7ba8116c5	correct	3,190 and 3,215.4 both within 2% of 3,215
+542b1b5266	refused	declines
+e9ccbecfc5	refused	declines
+a239f3bb94	refused	declines
+e52f28408d	refused	declines
+d543f8c35e	correct	Xilinx intangibles amortization
+36b7b3c5dc	refused	declines
+e660871fbd	refused	declines
+e1cccfdd17	refused	declines
+6c4f728857	refused	declines
+5c6b8effe1	refused	declines
+5d6f2f164a	wrong	"2" gives no answer
+a1b9b6ea7f	refused	declines
+e4766306c3	correct	proposal defeated
+f14b4705ea	wrong	says no; gold yes
+b8e2434aef	refused	declines
+a20bfe702a	refused	declines
+72ca67ae7a	partial	supplemental indentures, but wrong notes and no issuer substitution
+bae35fa436	correct	operations highest; stray "3"
+19d185515b	refused	declines
